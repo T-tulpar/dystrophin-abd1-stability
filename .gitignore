@@ -1,0 +1,48 @@
+# ============================================================================
+# ABD1 stability landscape — .gitignore
+#
+# POLICY: results are committed, heavy/regenerable raw data is not.
+# Anyone cloning this repo can inspect every number the poster is built from
+# without running PyRosetta, ThermoMPNN or ESM-2.
+# ============================================================================
+
+# ---------- 1. bulk raw downloads -------------------------------------------------
+# ClinVar bulk file (~460 MB). It sits at the REPO ROOT, not in raw/, so the
+# pattern deliberately has no directory prefix and matches the file anywhere.
+# Re-downloaded by scripts/02_collect.py.
+variant_summary.txt.gz
+variant_summary.txt.gz.ok
+
+# ---------- 2. third-party clones -------------------------------------------------
+# ThermoMPNN is a full git clone (~280 MB, with its own .git). Re-clonable.
+ThermoMPNN/
+
+# ---------- 3. model weights ------------------------------------------------------
+# ThermoMPNN checkpoint (~38 MB), third-party licence.
+models/
+*.pt
+*.pth
+*.ckpt
+
+# ---------- 4. mmCIF --------------------------------------------------------------
+# The PDB versions are committed; the mmCIF is redundant.
+structures/*.cif
+structures/*.cif.gz
+
+# ---------- 5. intermediate Rosetta poses -----------------------------------------
+# Inputs to the ddG, not results.
+out/rosetta/relaxed/
+
+# ---------- 6. run logs -----------------------------------------------------------
+logs/
+*.log
+
+# ---------- 7. python / editor / OS -----------------------------------------------
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+.venv/
+venv/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,12 @@
+[load] ThermoMPNN 4389 rows, ESM-2 4389 rows
+[merge] 4389 cells present in both tools
+[check] Spearman between the two percentile maps: +0.570 (expect ~0.69, matching e02)
+[grid] 20 substitutions x 232 positions = 4640 cells, 4389 filled (251 are the wt==alt diagonal and position 188)
+
+[overlay] clinical variants 251
+          literature panel 7: A168D, A171P, D165V, K18N, L172H, L54R, Y231N
+          P/LP 7: A171P, L108P, L54R, P223S, R145P, W112L, Y231N
+          backbone-special 34
+
+[out] out/figures/h01_landscape.png
+[out] out/figures/h01_landscape.pdf

@@ -1,0 +1,73 @@
+==============================================================================
+LOAD
+==============================================================================
+ThermoMPNN : 4389 rows, 231 positions
+Rosetta    : 253 rows   (ddg_clin277_v3_summary.csv)
+
+[screen] dropped 2 numerical failures:
+         G47W     ddg 1565.5  mean_d_fa_rep 2534.7
+         S162R    ddg 72.8  mean_d_fa_rep 46.8
+[screen] 251 variants retained
+
+[merge] 251/251 Rosetta variants matched a ThermoMPNN prediction
+
+==============================================================================
+INTER-TOOL AGREEMENT
+==============================================================================
+Spearman rho = +0.737   permutation p = 0.0010   n = 251
+(p is at the permutation floor whenever it prints 0.0010; report p < 0.002)
+Pearson  r   = +0.667   (magnitudes are not comparable; for reference only)
+
+the seven literature variants:
+  variant    Rosetta   ThermoMPNN
+  A171P        43.83        3.609
+  L54R         19.57        2.915
+  A168D        17.72        2.244
+  L172H        11.48        2.544
+  Y231N         7.99        3.070
+  D165V         6.16        1.512
+  K18N          2.13        0.890
+  Spearman on the panel (n=7): +0.750
+
+==============================================================================
+CLINICAL CLASS PROFILE
+==============================================================================
+class           n   Rosetta med    TM med   TM mean
+Benign         10          3.13     0.165     0.143
+Conflicting    27          6.12     0.864     0.990
+VUS           191          6.40     0.890     1.040
+P/LP            7         19.57     3.070     2.850
+Unknown        16          7.80     0.973     1.029
+
+==============================================================================
+AUC LADDER — ThermoMPNN (Rosetta values shown for reference)
+==============================================================================
+the FIRST-named class is always the positive class
+comparison                                         n     AUC            95% CI        p
+VUS vs Benign [ThermoMPNN]                       201   0.797   [0.658, 0.907]   0.0003
+VUS vs Benign [Rosetta]                          201   0.715   [0.557, 0.862]   0.0098
+P/LP vs VUS (all) [ThermoMPNN]                   198   0.934   [0.821, 0.997]   0.0001
+P/LP vs VUS (all) [Rosetta]                      198   0.844   [0.711, 0.956]   0.0009
+P/LP vs VUS (panel removed) [ThermoMPNN]         195   0.893   [0.692, 1.000]   0.0023
+P/LP vs VUS (panel removed) [Rosetta]            195   0.853   [0.691, 0.979]   0.0053
+P/LP vs Benign [ThermoMPNN]                       17   1.000   [1.000, 1.000]   0.0001
+P/LP vs Benign [Rosetta]                          17   0.971   [0.875, 1.000]   0.0002
+
+==============================================================================
+Gly/Pro CROSS-CHECK  (the reason ThermoMPNN was worth running)
+==============================================================================
+backbone-special (wt==G or alt==P): 34 (Gly->X 14, X->P 20)
+  P/LP variants that ARE backbone-special: A171P, L108P, R145P
+
+subset                         n   mean pct Rosetta   mean pct TM
+backbone-special              34              0.813         0.705
+  of which upper_bound        25              0.929         0.836
+upper_bound (all)             30              0.891         0.785
+other variants               217              0.453         0.470
+
+Reading: a subset whose magnitude Rosetta inflates shows a high Rosetta
+percentile and a LOWER ThermoMPNN percentile.  Compare the size of the
+drop against 'other variants'.  A drop to ~0.5 would mean the variants
+are ordinary; they are not.
+
+[plot] out/thermompnn/t02_scatter.png

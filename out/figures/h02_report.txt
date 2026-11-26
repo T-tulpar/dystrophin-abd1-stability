@@ -1,0 +1,20 @@
+======================================================================
+PER-POSITION PROFILE
+======================================================================
+ThermoMPNN  231 positions, n per position 19-19
+            mean ddG range -0.362 .. +2.799
+ESM-2       231 positions, n per position 19-19
+            mean ddG range -1.335 .. +11.595
+
+[agreement] Spearman between the two MEAN profiles: +0.610
+[agreement] Spearman between the two MAX  profiles: +0.554
+
+[top-10] ThermoMPNN: [183, 99, 141, 24, 151, 47, 173, 163, 186, 54]
+[top-10] ESM-2     : [166, 163, 224, 112, 99, 21, 231, 47, 76, 50]
+[top-10] shared    : 3/10 -> [47, 99, 163]
+           (a rank correlation is a whole-curve statistic; the top-N overlap
+            is what a reader actually asks: do the two methods point at the
+            same residues?)
+
+[out] out/figures/h02_profile.png
+[out] out/figures/h02_profile.csv

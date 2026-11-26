@@ -1,0 +1,27 @@
+======================================================================
+STRUCTURE MAP
+======================================================================
+ThermoMPNN 231 positions, ESM-2 231 positions
+
+[write] 9D58_chainA_thermompnn.pdb
+        1830 atoms, ThermoMPNN mean ddG (REU)
+        B range -0.362 .. +2.799  (centre +1.218)
+[write] 9D58_chainA_esm2.pdb
+        1830 atoms, ESM-2 mean ddG (-mean LLR)
+        B range -1.335 .. +11.595  (centre +5.130)
+[write] 9D58_chainA_diff.pdb
+        1830 atoms, z(ThermoMPNN) - z(ESM-2)
+        B range -3.168 .. +2.813  (centre -0.177)
+
+PyMOL, one line each:
+  load out/figures/9D58_chainA_thermompnn.pdb, tm
+  spectrum b, blue_white_red, tm, minimum=0.0, maximum=3.0
+
+  load out/figures/9D58_chainA_esm2.pdb, esm
+  spectrum b, blue_white_red, esm, minimum=0.5, maximum=2.5
+
+  load out/figures/9D58_chainA_diff.pdb, dif
+  spectrum b, blue_white_red, dif, minimum=-2.0, maximum=2.0
+
+Adjust the minimum/maximum to the printed B range if the colouring looks flat.
+For the diff file, keep the range symmetric or the divergence reads wrong.

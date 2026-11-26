@@ -1,0 +1,254 @@
+variant,uniprot_pos,pdb_pos,wt,mut,clinvar_sig,n_replicates,ddg_rosetta,ddg_stability,sd,se,ddg_min,ddg_max,mean_d_fa_rep,upper_bound
+G47W,47,49,G,W,Uncertain significance,3,22928.167,-22928.167,20295.272,11717.481,180.38,39180.76,41461.869,True
+G166V,166,168,G,V,Conflicting classifications of pathogenicity,3,53.344,-53.344,2.091,1.207,51.44,55.581,7.356,True
+G47R,47,49,G,R,Uncertain significance,3,50.754,-50.754,0.501,0.289,50.205,51.186,-0.335,False
+G67R,67,69,G,R,Uncertain significance,3,42.506,-42.506,4.076,2.353,38.973,46.966,1.653,False
+A171P,171,173,A,P,Likely pathogenic,3,40.394,-40.394,1.232,0.711,39.122,41.581,12.968,True
+T160P,160,162,T,P,Uncertain significance,3,40.302,-40.302,2.668,1.54,37.63,42.966,8.127,True
+A199P,199,201,A,P,Uncertain significance,3,40.26,-40.26,3.291,1.9,37.119,43.683,13.23,True
+T148P,148,150,T,P,Uncertain significance,3,37.343,-37.343,2.993,1.728,34.678,40.581,17.642,True
+G47V,47,49,G,V,-,3,36.708,-36.708,2.786,1.608,34.77,39.901,5.501,True
+A203P,203,205,A,P,Uncertain significance,3,36.048,-36.048,0.874,0.505,35.067,36.744,15.087,True
+A27P,27,29,A,P,Conflicting classifications of pathogenicity,3,34.514,-34.514,1.671,0.965,32.616,35.761,11.464,True
+R145P,145,147,R,P,Pathogenic/Likely pathogenic,3,34.373,-34.373,3.454,1.994,31.284,38.102,10.944,True
+L108P,108,110,L,P,Likely pathogenic,3,33.236,-33.236,1.896,1.095,31.89,35.405,7.374,True
+S227F,227,229,S,F,Uncertain significance,3,32.979,-32.979,2.037,1.176,30.919,34.992,2.709,False
+T20P,20,22,T,P,Uncertain significance,3,32.849,-32.849,2.124,1.226,30.744,34.99,9.786,True
+S147P,147,149,S,P,Uncertain significance,3,30.342,-30.342,2.56,1.478,27.749,32.867,9.23,True
+Q206P,206,208,Q,P,Uncertain significance,3,29.91,-29.91,2.55,1.472,26.966,31.451,5.711,True
+L44P,44,46,L,P,Uncertain significance,3,28.872,-28.872,2.264,1.307,26.261,30.28,3.26,False
+A192V,192,194,A,V,Uncertain significance,3,28.223,-28.223,25.339,14.629,12.222,57.438,26.119,True
+L50P,50,52,L,P,Uncertain significance,3,26.337,-26.337,0.098,0.057,26.259,26.447,3.628,False
+T107P,107,109,T,P,Uncertain significance,3,25.663,-25.663,1.053,0.608,24.729,26.805,12.558,True
+L51P,51,53,L,P,Uncertain significance,3,25.64,-25.64,1.883,1.087,24.484,27.813,8.291,True
+P223L,223,225,P,L,Uncertain significance,3,24.57,-24.57,7.311,4.221,16.52,30.798,0.019,False
+Q28P,28,30,Q,P,Uncertain significance,3,23.797,-23.797,1.016,0.586,22.682,24.67,11.409,True
+L57P,57,59,L,P,Uncertain significance,3,23.607,-23.607,1.003,0.579,22.648,24.649,3.911,False
+N158I,158,160,N,I,Uncertain significance,3,23.118,-23.118,0.828,0.478,22.622,24.074,0.988,False
+L74P,74,76,L,P,Uncertain significance,3,23.091,-23.091,3.213,1.855,19.383,25.064,6.357,True
+S162R,162,164,S,R,-,3,22.282,-22.282,4.538,2.62,18.931,27.447,-3.931,False
+R82P,82,84,R,P,Uncertain significance,3,21.104,-21.104,1.357,0.783,19.546,22.026,8.968,True
+G102V,102,104,G,V,-,3,20.859,-20.859,1.866,1.077,19.129,22.836,4.631,False
+A199E,199,201,A,E,Uncertain significance,3,20.442,-20.442,2.34,1.351,18.357,22.973,1.34,False
+L54R,54,56,L,R,Pathogenic,3,17.982,-17.982,0.109,0.063,17.89,18.103,-2.251,False
+D219E,219,221,D,E,Conflicting classifications of pathogenicity,3,17.839,-17.839,5.298,3.059,11.727,21.127,-3.66,False
+A168D,168,170,A,D,Uncertain significance,3,17.66,-17.66,1.531,0.884,16.029,19.065,0.88,False
+I232F,232,234,I,F,Uncertain significance,3,17.194,-17.194,1.775,1.025,16.059,19.24,3.784,False
+L40H,40,42,L,H,Uncertain significance,3,16.96,-16.96,4.544,2.624,13.87,22.178,1.753,False
+L140R,140,142,L,R,Conflicting classifications of pathogenicity,3,16.581,-16.581,2.84,1.639,13.426,18.932,-5.375,False
+G208A,208,210,G,A,Uncertain significance,3,16.552,-16.552,0.739,0.426,15.734,17.17,16.091,True
+W24R,24,26,W,R,Uncertain significance,3,16.37,-16.37,0.19,0.11,16.221,16.584,-4.291,False
+W163R,163,165,W,R,Uncertain significance,3,16.277,-16.277,2.079,1.2,14.787,18.652,-4.955,False
+W24C,24,26,W,C,Uncertain significance,3,16.177,-16.177,0.054,0.031,16.136,16.238,-2.883,False
+L40F,40,42,L,F,Uncertain significance,3,16.114,-16.114,0.644,0.372,15.511,16.792,1.787,False
+M230R,230,232,M,R,Uncertain significance,3,15.796,-15.796,6.456,3.727,11.757,23.241,-1.798,False
+W163S,163,165,W,S,Uncertain significance,3,15.652,-15.652,0.174,0.1,15.462,15.803,-4.642,False
+G47A,47,49,G,A,Uncertain significance,3,15.443,-15.443,2.827,1.632,12.874,18.472,2.044,False
+L140F,140,142,L,F,Uncertain significance,3,15.213,-15.213,5.833,3.368,8.512,19.145,3.576,False
+M230I,230,232,M,I,Uncertain significance,3,15.089,-15.089,0.377,0.218,14.654,15.321,4.484,False
+N76K,76,78,N,K,-,3,14.985,-14.985,0.637,0.368,14.253,15.412,1.342,False
+N158H,158,160,N,H,Conflicting classifications of pathogenicity,3,14.917,-14.917,1.007,0.582,14.072,16.031,0.792,False
+P223T,223,225,P,T,Uncertain significance,3,14.839,-14.839,0.235,0.136,14.581,15.04,-2.665,False
+L57R,57,59,L,R,Conflicting classifications of pathogenicity,3,14.586,-14.586,0.395,0.228,14.27,15.029,-3.117,False
+I232M,232,234,I,M,Benign/Likely benign,3,13.959,-13.959,4.097,2.365,10.72,18.564,1.637,False
+P223S,223,225,P,S,Likely pathogenic,3,13.854,-13.854,0.134,0.078,13.71,13.977,-2.772,False
+W163L,163,165,W,L,Uncertain significance,3,13.403,-13.403,0.29,0.168,13.227,13.738,-2.576,False
+T160N,160,162,T,N,Conflicting classifications of pathogenicity,3,13.066,-13.066,0.732,0.423,12.37,13.829,-2.894,False
+N26H,26,28,N,H,Uncertain significance,3,12.635,-12.635,0.15,0.087,12.477,12.776,0.314,False
+V89D,89,91,V,D,Uncertain significance,3,12.634,-12.634,0.236,0.136,12.388,12.857,-4.311,False
+W118L,118,120,W,L,-,3,12.346,-12.346,1.012,0.585,11.236,13.219,-3.046,False
+I37N,37,39,I,N,Uncertain significance,3,12.224,-12.224,0.791,0.457,11.553,13.097,-1.512,False
+V156G,156,158,V,G,Uncertain significance,3,12.191,-12.191,0.219,0.126,11.949,12.375,-1.951,False
+M230K,230,232,M,K,Uncertain significance,3,12.191,-12.191,0.28,0.162,11.879,12.421,-2.48,False
+V77D,77,79,V,D,Uncertain significance,3,12.082,-12.082,0.917,0.529,11.056,12.82,-3.506,False
+L50F,50,52,L,F,Uncertain significance,3,11.923,-11.923,1.351,0.78,10.942,13.464,1.631,False
+W118R,118,120,W,R,Uncertain significance,3,11.255,-11.255,0.563,0.325,10.604,11.584,-5.199,False
+L235H,235,237,L,H,Uncertain significance,3,10.832,-10.832,1.952,1.127,9.304,13.031,0.064,False
+V100L,100,102,V,L,Uncertain significance,3,10.48,-10.48,0.296,0.171,10.144,10.701,-3.412,False
+L40V,40,42,L,V,Uncertain significance,3,10.453,-10.453,4.046,2.336,5.816,13.261,2.21,False
+N158K,158,160,N,K,Uncertain significance,3,10.369,-10.369,0.095,0.055,10.259,10.426,2.056,False
+G102R,102,104,G,R,Uncertain significance,3,10.279,-10.279,2.412,1.393,8.134,12.89,0.302,False
+R177K,177,179,R,K,Uncertain significance,3,10.164,-10.164,0.153,0.089,10.003,10.308,-1.573,False
+N158T,158,160,N,T,Uncertain significance,3,10.158,-10.158,0.351,0.203,9.937,10.563,11.555,True
+W118C,118,120,W,C,Uncertain significance,3,10.069,-10.069,0.041,0.024,10.033,10.113,-3.645,False
+V100I,100,102,V,I,Conflicting classifications of pathogenicity,3,10.039,-10.039,2.432,1.404,7.283,11.886,0.926,False
+L235F,235,237,L,F,Uncertain significance,3,9.992,-9.992,1.902,1.098,7.796,11.132,1.126,False
+D217Y,217,219,D,Y,Uncertain significance,3,9.981,-9.981,1.703,0.983,8.972,11.948,3.275,False
+E55K,55,57,E,K,Uncertain significance,3,9.855,-9.855,0.079,0.046,9.799,9.946,-2.755,False
+S175R,175,177,S,R,Uncertain significance,3,9.757,-9.757,0.384,0.222,9.315,9.999,-2.768,False
+G56V,56,58,G,V,Uncertain significance,3,9.673,-9.673,1.723,0.995,7.69,10.806,4.236,False
+R195L,195,197,R,L,Uncertain significance,3,9.591,-9.591,2.745,1.585,6.82,12.309,3.076,False
+N26K,26,28,N,K,Conflicting classifications of pathogenicity,3,9.543,-9.543,0.066,0.038,9.479,9.611,-0.458,False
+D98G,98,100,D,G,Uncertain significance,3,9.514,-9.514,0.038,0.022,9.475,9.552,-1.235,False
+L106V,106,108,L,V,Uncertain significance,3,9.48,-9.48,1.21,0.699,8.631,10.866,1.745,False
+P152L,152,154,P,L,Uncertain significance,3,9.458,-9.458,0.442,0.255,9.097,9.951,-1.28,False
+T58K,58,60,T,K,Uncertain significance,3,9.417,-9.417,1.253,0.724,8.269,10.754,-2.948,False
+D46V,46,48,D,V,Conflicting classifications of pathogenicity,3,9.155,-9.155,0.009,0.005,9.149,9.166,2.247,False
+L212V,212,214,L,V,Uncertain significance,3,9.057,-9.057,0.853,0.493,8.44,10.031,1.127,False
+W112L,112,114,W,L,Likely pathogenic,3,8.991,-8.991,0.634,0.366,8.26,9.371,-1.784,False
+M124I,124,126,M,I,Uncertain significance,3,8.943,-8.943,1.632,0.942,7.18,10.402,0.882,False
+L50H,50,52,L,H,Uncertain significance,3,8.783,-8.783,0.612,0.353,8.408,9.489,-2.099,False
+R70G,70,72,R,G,Uncertain significance,3,8.648,-8.648,0.071,0.041,8.601,8.73,-0.729,False
+L239F,239,241,L,F,Uncertain significance,3,8.503,-8.503,0.913,0.527,7.823,9.54,-4.061,False
+D217N,217,219,D,N,Conflicting classifications of pathogenicity,3,8.231,-8.231,0.393,0.227,7.981,8.684,0.14,False
+D219V,219,221,D,V,Uncertain significance,3,8.205,-8.205,0.676,0.39,7.455,8.767,-3.252,False
+D43Y,43,45,D,Y,-,3,7.988,-7.988,0.701,0.405,7.274,8.676,2.59,False
+D217A,217,219,D,A,Uncertain significance,3,7.978,-7.978,0.153,0.088,7.886,8.155,-0.988,False
+D214N,214,216,D,N,Uncertain significance,3,7.948,-7.948,0.973,0.562,6.873,8.77,-1.49,False
+L235V,235,237,L,V,Uncertain significance,3,7.865,-7.865,0.771,0.445,6.991,8.45,-0.811,False
+F32L,32,34,F,L,Uncertain significance,3,7.833,-7.833,0.567,0.327,7.375,8.467,-3.166,False
+M230T,230,232,M,T,Uncertain significance,3,7.807,-7.807,0.679,0.392,7.401,8.59,-2.402,False
+D52G,52,54,D,G,Uncertain significance,3,7.7,-7.7,0.042,0.024,7.657,7.74,-1.74,False
+L172H,172,174,L,H,,3,7.661,-7.661,0.493,0.285,7.144,8.126,-0.493,False
+R177M,177,179,R,M,-,3,7.632,-7.632,0.128,0.074,7.485,7.72,-1.562,False
+R177S,177,179,R,S,Uncertain significance,3,7.423,-7.423,0.09,0.052,7.328,7.506,-2.635,False
+L235I,235,237,L,I,Uncertain significance,3,7.37,-7.37,0.554,0.32,6.983,8.005,0.837,False
+I111N,111,113,I,N,Uncertain significance,3,7.343,-7.343,0.512,0.295,6.753,7.65,-1.632,False
+Y231N,231,233,Y,N,Pathogenic,3,7.318,-7.318,0.083,0.048,7.245,7.408,-2.65,False
+N26S,26,28,N,S,-,3,7.223,-7.223,0.217,0.125,6.997,7.428,-0.553,False
+L140V,140,142,L,V,Likely benign,3,7.216,-7.216,1.964,1.134,5.225,9.152,-0.996,False
+M124V,124,126,M,V,Uncertain significance,3,7.069,-7.069,2.366,1.366,5.168,9.718,1.131,False
+V89A,89,91,V,A,Uncertain significance,3,7.057,-7.057,0.05,0.029,7.024,7.114,-2.587,False
+I94T,94,96,I,T,Uncertain significance,3,7.021,-7.021,0.039,0.023,6.993,7.066,-4.045,False
+A73T,73,75,A,T,Uncertain significance,3,6.953,-6.953,0.406,0.234,6.549,7.36,0.79,False
+V89I,89,91,V,I,Uncertain significance,3,6.908,-6.908,2.164,1.249,5.467,9.396,0.517,False
+N135T,135,137,N,T,Uncertain significance,3,6.853,-6.853,0.687,0.397,6.062,7.301,2.221,False
+R177T,177,179,R,T,-,3,6.796,-6.796,0.169,0.097,6.613,6.945,-0.936,False
+V83F,83,85,V,F,Uncertain significance,3,6.751,-6.751,0.321,0.185,6.47,7.101,4.072,False
+D165Y,165,167,D,Y,Uncertain significance,3,6.693,-6.693,0.06,0.035,6.625,6.738,-0.345,False
+I228N,228,230,I,N,Uncertain significance,3,6.672,-6.672,0.104,0.06,6.593,6.79,-1.944,False
+L110F,110,112,L,F,Uncertain significance,3,6.649,-6.649,0.766,0.442,5.956,7.471,2.272,False
+L81Q,81,83,L,Q,Uncertain significance,3,6.647,-6.647,0.227,0.131,6.471,6.903,0.007,False
+I228L,228,230,I,L,Uncertain significance,3,6.595,-6.595,0.477,0.276,6.051,6.944,1.054,False
+I99T,99,101,I,T,Uncertain significance,3,6.59,-6.59,0.096,0.055,6.512,6.697,-2.508,False
+K23I,23,25,K,I,Uncertain significance,3,6.584,-6.584,0.437,0.253,6.188,7.053,1.383,False
+V218L,218,220,V,L,Uncertain significance,3,6.487,-6.487,0.29,0.168,6.271,6.817,3.029,False
+P63T,63,65,P,T,Uncertain significance,3,6.445,-6.445,0.055,0.032,6.384,6.492,-0.124,False
+I111L,111,113,I,L,Uncertain significance,3,6.442,-6.442,1.972,1.138,5.204,8.715,0.827,False
+N76S,76,78,N,S,Uncertain significance,3,6.385,-6.385,0.046,0.027,6.332,6.413,-0.437,False
+R13G,13,15,R,G,-,3,6.326,-6.326,1.711,0.988,4.488,7.871,-1.056,False
+R49C,49,51,R,C,Conflicting classifications of pathogenicity,3,6.28,-6.28,0.277,0.16,5.962,6.467,0.54,False
+R145G,145,147,R,G,Uncertain significance,3,6.173,-6.173,0.035,0.02,6.135,6.205,-1.446,False
+T233I,233,235,T,I,Uncertain significance,3,6.119,-6.119,1.433,0.827,4.961,7.722,1.975,False
+I209T,209,211,I,T,Conflicting classifications of pathogenicity,3,6.045,-6.045,0.314,0.181,5.734,6.363,-2.626,False
+D165V,165,167,D,V,Uncertain significance,3,5.966,-5.966,0.11,0.063,5.866,6.084,0.909,False
+T58I,58,60,T,I,Uncertain significance,3,5.905,-5.905,1.249,0.721,4.463,6.634,-1.568,False
+N26D,26,28,N,D,Conflicting classifications of pathogenicity,3,5.876,-5.876,0.065,0.037,5.811,5.941,-0.324,False
+P240T,240,242,P,T,Uncertain significance,3,5.741,-5.741,0.198,0.114,5.619,5.97,-1.849,False
+V156I,156,158,V,I,Uncertain significance,3,5.704,-5.704,0.576,0.333,5.181,6.322,4.754,False
+A168G,168,170,A,G,Uncertain significance,3,5.697,-5.697,0.019,0.011,5.677,5.714,-0.907,False
+T193I,193,195,T,I,Uncertain significance,3,5.654,-5.654,0.291,0.168,5.322,5.868,-2.188,False
+V238I,238,240,V,I,Uncertain significance,3,5.55,-5.55,1.98,1.143,4.329,7.835,-3.702,False
+N103S,103,105,N,S,Uncertain significance,3,5.516,-5.516,0.518,0.299,5.095,6.095,-0.38,False
+V25A,25,27,V,A,Uncertain significance,3,5.43,-5.43,0.17,0.098,5.239,5.566,-2.386,False
+E65K,65,67,E,K,Uncertain significance,3,5.394,-5.394,0.036,0.021,5.371,5.435,-0.402,False
+L172V,172,174,L,V,Conflicting classifications of pathogenicity,3,5.317,-5.317,0.19,0.11,5.108,5.48,-3.311,False
+K34E,34,36,K,E,Uncertain significance,3,4.962,-4.962,0.12,0.069,4.828,5.061,-1.171,False
+P63S,63,65,P,S,Uncertain significance,3,4.943,-4.943,0.024,0.014,4.926,4.971,-1.292,False
+W143C,143,145,W,C,Uncertain significance,3,4.88,-4.88,3.826,2.209,2.554,9.297,-3.07,False
+P178S,178,180,P,S,Uncertain significance,3,4.824,-4.824,0.061,0.035,4.764,4.885,-0.97,False
+A203G,203,205,A,G,Uncertain significance,3,4.817,-4.817,0.095,0.055,4.716,4.904,-1.892,False
+G109R,109,111,G,R,Uncertain significance,3,4.813,-4.813,1.23,0.71,3.733,6.152,0.179,False
+K225R,225,227,K,R,Uncertain significance,3,4.811,-4.811,0.138,0.08,4.7,4.966,-0.521,False
+S96N,96,98,S,N,Uncertain significance,3,4.741,-4.741,0.215,0.124,4.493,4.87,-0.251,False
+N135S,135,137,N,S,Likely benign,3,4.718,-4.718,0.093,0.053,4.62,4.804,-0.275,False
+G33R,33,35,G,R,Uncertain significance,3,4.693,-4.693,0.075,0.043,4.609,4.753,3.904,False
+I115V,115,117,I,V,Uncertain significance,3,4.646,-4.646,0.029,0.017,4.613,4.665,0.167,False
+K225E,225,227,K,E,Uncertain significance,3,4.629,-4.629,0.225,0.13,4.395,4.843,-0.483,False
+S227C,227,229,S,C,Likely benign,3,4.56,-4.56,0.596,0.344,3.983,5.173,1.368,False
+K121N,121,123,K,N,Uncertain significance,3,4.495,-4.495,0.471,0.272,4.097,5.016,-0.729,False
+Y205C,205,207,Y,C,Uncertain significance,3,4.459,-4.459,0.012,0.007,4.446,4.468,-0.356,False
+F32S,32,34,F,S,Uncertain significance,3,4.454,-4.454,0.248,0.143,4.175,4.648,-1.591,False
+K64E,64,66,K,E,-,3,4.416,-4.416,0.089,0.051,4.327,4.505,-0.362,False
+K64I,64,66,K,I,Uncertain significance,3,4.387,-4.387,0.17,0.098,4.269,4.582,-0.45,False
+P240S,240,242,P,S,Uncertain significance,3,4.372,-4.372,0.265,0.153,4.135,4.658,-1.946,False
+D15H,15,17,D,H,Conflicting classifications of pathogenicity,3,4.321,-4.321,1.753,1.012,2.51,6.01,0.03,False
+I232L,232,234,I,L,Conflicting classifications of pathogenicity,3,4.277,-4.277,2.531,1.461,2.805,7.2,-0.47,False
+K211Q,211,213,K,Q,Uncertain significance,3,4.205,-4.205,0.128,0.074,4.057,4.28,-0.655,False
+V187L,187,189,V,L,Uncertain significance,3,4.147,-4.147,1.21,0.699,3.178,5.504,-2.799,False
+Q153R,153,155,Q,R,Conflicting classifications of pathogenicity,3,4.075,-4.075,0.306,0.177,3.835,4.42,0.006,False
+S164C,164,166,S,C,Uncertain significance,3,4.072,-4.072,0.032,0.018,4.051,4.109,1.485,False
+V123I,123,125,V,I,Uncertain significance,3,3.981,-3.981,0.131,0.076,3.83,4.07,0.068,False
+A27V,27,29,A,V,Uncertain significance,3,3.872,-3.872,0.579,0.334,3.424,4.525,0.581,False
+D219H,219,221,D,H,Uncertain significance,3,3.845,-3.845,0.118,0.068,3.748,3.977,-0.608,False
+T148A,148,150,T,A,Uncertain significance,3,3.776,-3.776,0.082,0.047,3.706,3.866,-0.126,False
+H104L,104,106,H,L,Likely benign,3,3.755,-3.755,3.632,2.097,0.127,7.391,0.391,False
+E137D,137,139,E,D,Uncertain significance,3,3.748,-3.748,0.551,0.318,3.385,4.382,-1.495,False
+H72Y,72,74,H,Y,Uncertain significance,3,3.573,-3.573,0.608,0.351,2.94,4.152,4.703,False
+N201I,201,203,N,I,Uncertain significance,3,3.546,-3.546,1.026,0.593,2.61,4.643,2.26,False
+R49H,49,51,R,H,Conflicting classifications of pathogenicity,3,3.534,-3.534,0.444,0.256,3.022,3.796,0.45,False
+I114V,114,116,I,V,-,3,3.361,-3.361,0.109,0.063,3.264,3.478,0.801,False
+G109S,109,111,G,S,Uncertain significance,3,3.355,-3.355,0.072,0.042,3.277,3.42,-0.466,False
+I99V,99,101,I,V,Conflicting classifications of pathogenicity,3,3.33,-3.33,0.105,0.06,3.254,3.449,-1.303,False
+R204G,204,206,R,G,Uncertain significance,3,3.229,-3.229,0.14,0.081,3.067,3.32,-0.193,False
+S136G,136,138,S,G,Uncertain significance,3,3.211,-3.211,0.879,0.508,2.535,4.205,-0.345,False
+N87S,87,89,N,S,Uncertain significance,3,3.144,-3.144,0.008,0.004,3.137,3.152,-0.249,False
+I228V,228,230,I,V,Uncertain significance,3,3.113,-3.113,0.123,0.071,3.017,3.252,0.162,False
+T107S,107,109,T,S,Uncertain significance,3,3.098,-3.098,0.332,0.192,2.715,3.305,-0.434,False
+Q194H,194,196,Q,H,Uncertain significance,3,3.098,-3.098,0.054,0.031,3.037,3.139,-0.356,False
+Q206H,206,208,Q,H,Uncertain significance,3,3.07,-3.07,0.334,0.193,2.685,3.274,-0.093,False
+E65Q,65,67,E,Q,Uncertain significance,3,3.011,-3.011,0.059,0.034,2.959,3.076,0.199,False
+E197K,197,199,E,K,Uncertain significance,3,3.0,-3.0,0.202,0.116,2.821,3.219,-0.58,False
+K64T,64,66,K,T,Uncertain significance,3,2.955,-2.955,0.06,0.035,2.9,3.02,-0.474,False
+Q194R,194,196,Q,R,Uncertain significance,3,2.875,-2.875,0.906,0.523,1.926,3.73,0.34,False
+Q237H,237,239,Q,H,Uncertain significance,3,2.863,-2.863,0.088,0.051,2.781,2.956,-0.087,False
+K79E,79,81,K,E,Uncertain significance,3,2.781,-2.781,0.013,0.008,2.772,2.796,-0.279,False
+F41V,41,43,F,V,Uncertain significance,3,2.777,-2.777,4.19,2.419,-0.559,7.481,-1.32,False
+R145Q,145,147,R,Q,Conflicting classifications of pathogenicity,3,2.772,-2.772,0.054,0.031,2.724,2.83,0.35,False
+G95V,95,97,G,V,Uncertain significance,3,2.769,-2.769,0.271,0.156,2.603,3.081,3.973,False
+K18N,18,20,K,N,Uncertain significance,3,2.737,-2.737,3.164,1.827,-0.325,5.995,-1.098,False
+S142G,142,144,S,G,Uncertain significance,3,2.661,-2.661,0.023,0.013,2.644,2.687,-0.157,False
+S191L,191,193,S,L,Uncertain significance,3,2.523,-2.523,0.351,0.203,2.133,2.813,1.073,False
+V83I,83,85,V,I,Conflicting classifications of pathogenicity,3,2.508,-2.508,0.039,0.023,2.471,2.549,-0.407,False
+G109A,109,111,G,A,Likely benign,3,2.473,-2.473,0.257,0.148,2.253,2.755,-0.708,False
+V92E,92,94,V,E,Uncertain significance,3,2.404,-2.404,0.084,0.049,2.341,2.5,-0.678,False
+F29L,29,31,F,L,Uncertain significance,3,2.382,-2.382,0.06,0.035,2.335,2.45,-2.577,False
+R13K,13,15,R,K,Benign,3,2.206,-2.206,1.689,0.975,0.635,3.993,0.077,False
+Q28E,28,30,Q,E,Uncertain significance,3,2.2,-2.2,0.294,0.17,1.996,2.538,0.541,False
+H176Q,176,178,H,Q,Uncertain significance,3,2.11,-2.11,0.167,0.097,1.959,2.29,-2.768,False
+I157M,157,159,I,M,Uncertain significance,3,2.096,-2.096,0.069,0.04,2.026,2.164,-0.686,False
+E65D,65,67,E,D,Uncertain significance,3,2.055,-2.055,0.094,0.054,1.947,2.118,0.538,False
+I209V,209,211,I,V,Uncertain significance,3,1.952,-1.952,0.393,0.227,1.703,2.405,-2.346,False
+S185N,185,187,S,N,Conflicting classifications of pathogenicity,3,1.925,-1.925,0.2,0.115,1.743,2.139,1.237,False
+H104Y,104,106,H,Y,Uncertain significance,3,1.914,-1.914,0.6,0.346,1.422,2.583,-0.112,False
+R82W,82,84,R,W,Conflicting classifications of pathogenicity,3,1.732,-1.732,0.024,0.014,1.705,1.747,-0.163,False
+K31E,31,33,K,E,Uncertain significance,3,1.699,-1.699,0.254,0.147,1.516,1.988,-0.295,False
+W143L,143,145,W,L,Uncertain significance,3,1.555,-1.555,3.2,1.848,-1.362,4.978,-3.001,False
+K31R,31,33,K,R,-,3,1.51,-1.51,0.084,0.048,1.421,1.587,0.113,False
+T97A,97,99,T,A,Uncertain significance,3,1.507,-1.507,0.072,0.041,1.431,1.573,-0.347,False
+N155S,155,157,N,S,Uncertain significance,3,1.484,-1.484,0.101,0.058,1.369,1.553,0.001,False
+T97N,97,99,T,N,-,3,1.454,-1.454,0.028,0.016,1.423,1.476,-0.017,False
+H36L,36,38,H,L,Uncertain significance,3,1.439,-1.439,0.065,0.038,1.365,1.488,0.111,False
+V218I,218,220,V,I,Uncertain significance,3,1.405,-1.405,0.62,0.358,0.963,2.114,0.51,False
+N184S,184,186,N,S,Uncertain significance,3,1.335,-1.335,0.395,0.228,1.091,1.791,0.414,False
+S142C,142,144,S,C,Uncertain significance,3,1.33,-1.33,0.47,0.271,0.964,1.86,0.339,False
+N122T,122,124,N,T,Uncertain significance,3,1.279,-1.279,0.33,0.191,0.98,1.633,-0.316,False
+R13S,13,15,R,S,Uncertain significance,3,1.193,-1.193,1.749,1.01,-0.628,2.861,-0.845,False
+N113S,113,115,N,S,Likely benign,3,1.174,-1.174,0.09,0.052,1.075,1.25,-2.529,False
+Q190E,190,192,Q,E,Uncertain significance,3,1.148,-1.148,0.097,0.056,1.073,1.258,-0.01,False
+N86K,86,88,N,K,Uncertain significance,3,1.101,-1.101,0.038,0.022,1.057,1.127,2.267,False
+T161S,161,163,T,S,-,3,1.06,-1.06,0.088,0.051,0.987,1.158,-1.243,False
+N150H,150,152,N,H,Uncertain significance,3,1.056,-1.056,0.009,0.005,1.05,1.066,-0.01,False
+A27E,27,29,A,E,Uncertain significance,3,0.996,-0.996,0.216,0.125,0.762,1.189,-1.156,False
+N201S,201,203,N,S,Uncertain significance,3,0.933,-0.933,0.04,0.023,0.904,0.979,0.039,False
+S42N,42,44,S,N,Conflicting classifications of pathogenicity,3,0.924,-0.924,0.065,0.038,0.852,0.98,-0.025,False
+H36P,36,38,H,P,Uncertain significance,3,0.906,-0.906,0.098,0.056,0.802,0.996,3.073,False
+N75S,75,77,N,S,Uncertain significance,3,0.852,-0.852,0.066,0.038,0.812,0.928,0.091,False
+N86S,86,88,N,S,Uncertain significance,3,0.852,-0.852,0.002,0.001,0.85,0.854,-0.142,False
+N93S,93,95,N,S,-,3,0.852,-0.852,0.012,0.007,0.839,0.863,-0.005,False
+Q189K,189,191,Q,K,Uncertain significance,3,0.848,-0.848,0.473,0.273,0.486,1.383,0.835,False
+R204S,204,206,R,S,Uncertain significance,3,0.807,-0.807,0.203,0.117,0.574,0.94,-0.091,False
+Q85R,85,87,Q,R,Uncertain significance,3,0.806,-0.806,0.008,0.005,0.798,0.815,-0.098,False
+R48K,48,50,R,K,Likely benign,3,0.805,-0.805,0.066,0.038,0.733,0.863,-0.052,False
+T134N,134,136,T,N,Uncertain significance,3,0.797,-0.797,0.185,0.107,0.584,0.916,-0.065,False
+E216D,216,218,E,D,Uncertain significance,3,0.673,-0.673,0.003,0.002,0.669,0.675,-0.05,False
+N122S,122,124,N,S,Uncertain significance,3,0.524,-0.524,0.063,0.036,0.48,0.596,-0.296,False
+A129T,129,131,A,T,Uncertain significance,3,0.468,-0.468,0.181,0.105,0.331,0.673,-0.04,False
+T221N,221,223,T,N,Likely benign,3,0.459,-0.459,0.031,0.018,0.426,0.486,-0.312,False
+T134S,134,136,T,S,Uncertain significance,3,0.405,-0.405,0.109,0.063,0.278,0.468,-0.082,False
+E210D,210,212,E,D,Conflicting classifications of pathogenicity,3,0.392,-0.392,0.176,0.101,0.278,0.594,-0.891,False
+R82Q,82,84,R,Q,Conflicting classifications of pathogenicity,3,0.322,-0.322,0.015,0.009,0.312,0.339,0.447,False
+R82L,82,84,R,L,Uncertain significance,3,0.206,-0.206,0.01,0.006,0.2,0.218,0.328,False
+I157L,157,159,I,L,Uncertain significance,3,-0.035,0.035,0.068,0.039,-0.08,0.043,-0.624,False
+N93D,93,95,N,D,Uncertain significance,3,-0.1,0.1,0.02,0.012,-0.123,-0.086,-0.005,False
+T233A,233,235,T,A,Uncertain significance,3,-1.012,1.012,1.2,0.693,-2.372,-0.102,-2.23,False

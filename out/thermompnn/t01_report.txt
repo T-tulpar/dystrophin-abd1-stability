@@ -1,0 +1,40 @@
+[pdb] structures/9D58_chainA.pdb chain A: 232 residues, PDB 13..244
+[raw] out/thermompnn/ThermoMPNN_inference_9D58_chainA.csv: 4640 rows, 232 positions
+[check] index->residue wild-type letters: 4640/4640 match
+
+[anchors] seven literature positions
+  UniProt   18  index   7  PDB  20  WT K (expected K)  ok
+  UniProt   54  index  43  PDB  56  WT L (expected L)  ok
+  UniProt  165  index 154  PDB 167  WT D (expected D)  ok
+  UniProt  168  index 157  PDB 170  WT A (expected A)  ok
+  UniProt  171  index 160  PDB 173  WT A (expected A)  ok
+  UniProt  172  index 161  PDB 174  WT L (expected L)  ok
+  UniProt  231  index 220  PDB 233  WT Y (expected Y)  ok
+
+[filter] dropped 232 self-mutations (wt == alt)
+[filter] dropped 19 substitutions at UniProt 188 (C188S)
+
+[space] built from raw: 4389 rows over 231 positions
+        every position carries exactly 19 substitutions
+
+[xref] out/mut_saturation.txt: 4389 rows over 231 positions
+        positions predicted but absent from the file: [186]
+        positions in the file but not predictable:    [188]
+!! 38 (position, wt, alt) triples disagree -> out/thermompnn/t01_space_disagreement.csv
+        NOTE: mut_saturation.txt is a cross-check, not the driver.
+
+[sign] the seven characterized substitutions (all experimentally destabilizing):
+  K18N   UniProt   18  ddG_pred +0.890
+  L54R   UniProt   54  ddG_pred +2.915
+  D165V  UniProt  165  ddG_pred +1.512
+  A168D  UniProt  168  ddG_pred +2.244
+  A171P  UniProt  171  ddG_pred +3.609
+  L172H  UniProt  172  ddG_pred +2.544
+  Y231N  UniProt  231  ddG_pred +3.070
+[sign] VERDICT: 7/7 positive -> POSITIVE ddG_pred means destabilizing.
+
+[out] out/thermompnn/ddg_saturation.csv: 4389 rows over 231 positions
+      ddg: min -1.043  median +0.860  max +4.245   (positive = destabilizing)
+      backbone_special (wt==G or alt==P): 423 rows = 209 Gly->X + 214 X->P
+      (for the 253 clinical variants a01 will report its own count;
+       the master plan's '30/253' must be reconciled with this definition)

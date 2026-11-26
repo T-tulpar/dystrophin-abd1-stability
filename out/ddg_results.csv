@@ -1,0 +1,7 @@
+label,pdb_resnum,alt,replicate,ddG_kcal_mol,e_wt,e_mut,status,seconds,protocol
+L54R,56,R,1,+6.816,-702.36,-695.55,OK,8.5,"local pack+cartmin(10A, 3 cycles, ref2015_cart, relax3)"
+L54R,56,R,2,+6.816,-702.36,-695.55,OK,8.5,"local pack+cartmin(10A, 3 cycles, ref2015_cart, relax3)"
+L54R,56,R,3,+6.816,-702.36,-695.55,OK,8.4,"local pack+cartmin(10A, 3 cycles, ref2015_cart, relax3)"
+Y231N,233,N,1,+7.044,-706.56,-699.52,OK,11.0,"local pack+cartmin(10A, 3 cycles, ref2015_cart, relax3)"
+Y231N,233,N,2,+7.775,-706.58,-698.81,OK,11.0,"local pack+cartmin(10A, 3 cycles, ref2015_cart, relax3)"
+Y231N,233,N,3,+6.592,-706.57,-699.97,OK,11.2,"local pack+cartmin(10A, 3 cycles, ref2015_cart, relax3)"

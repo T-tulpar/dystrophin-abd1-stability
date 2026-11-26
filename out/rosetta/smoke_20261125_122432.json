@@ -1,0 +1,290 @@
+{
+  "generated": "20261125_122432",
+  "script": "scripts/rosetta/r01_smoke.py",
+  "structure": "structures/9D58_chainA.pdb",
+  "scorefunction": "ref2015_cart",
+  "capacity": {
+    "cartesian_relax": true,
+    "cartesian_min": true
+  },
+  "design": "paired WT/mutant at the same site and seed; global cartesian minimisation, local repack",
+  "thresholds": {
+    "noise_tolerance": 1.0,
+    "signal_to_noise": 3.0,
+    "clash_tolerance": 5.0
+  },
+  "radius_A": 8.0,
+  "iterations": 3,
+  "relax_rounds": 2,
+  "seed": 20260101,
+  "sign_convention": {
+    "ddg_rosetta": "E_mut - E_wt ; >0 = destabilising",
+    "ddg_stability": "-ddg_rosetta ; <0 = destabilising"
+  },
+  "numbering": {
+    "uniprot_offset": 2,
+    "first_pdb": 13,
+    "last_pdb": 244
+  },
+  "incomplete_sidechains": [
+    {
+      "chain": "A",
+      "pdb_resnum": 16,
+      "icode": "",
+      "uniprot_pos": 14,
+      "resname": "GLU",
+      "n_missing": 4,
+      "missing_atoms": "CD;CG;OE1;OE2"
+    },
+    {
+      "chain": "A",
+      "pdb_resnum": 37,
+      "icode": "",
+      "uniprot_pos": 35,
+      "resname": "GLN",
+      "n_missing": 3,
+      "missing_atoms": "CD;NE2;OE1"
+    },
+    {
+      "chain": "A",
+      "pdb_resnum": 40,
+      "icode": "",
+      "uniprot_pos": 38,
+      "resname": "GLU",
+      "n_missing": 4,
+      "missing_atoms": "CD;CG;OE1;OE2"
+    },
+    {
+      "chain": "A",
+      "pdb_resnum": 70,
+      "icode": "",
+      "uniprot_pos": 68,
+      "resname": "SER",
+      "n_missing": 1,
+      "missing_atoms": "OG"
+    },
+    {
+      "chain": "A",
+      "pdb_resnum": 90,
+      "icode": "",
+      "uniprot_pos": 88,
+      "resname": "ASN",
+      "n_missing": 3,
+      "missing_atoms": "CG;ND2;OD1"
+    },
+    {
+      "chain": "A",
+      "pdb_resnum": 92,
+      "icode": "",
+      "uniprot_pos": 90,
+      "resname": "ASP",
+      "n_missing": 3,
+      "missing_atoms": "CG;OD1;OD2"
+    },
+    {
+      "chain": "A",
+      "pdb_resnum": 107,
+      "icode": "",
+      "uniprot_pos": 105,
+      "resname": "LYS",
+      "n_missing": 3,
+      "missing_atoms": "CD;CE;NZ"
+    },
+    {
+      "chain": "A",
+      "pdb_resnum": 127,
+      "icode": "",
+      "uniprot_pos": 125,
+      "resname": "LYS",
+      "n_missing": 3,
+      "missing_atoms": "CD;CE;NZ"
+    },
+    {
+      "chain": "A",
+      "pdb_resnum": 128,
+      "icode": "",
+      "uniprot_pos": 126,
+      "resname": "ASN",
+      "n_missing": 3,
+      "missing_atoms": "CG;ND2;OD1"
+    },
+    {
+      "chain": "A",
+      "pdb_resnum": 129,
+      "icode": "",
+      "uniprot_pos": 127,
+      "resname": "ILE",
+      "n_missing": 1,
+      "missing_atoms": "CD1"
+    },
+    {
+      "chain": "A",
+      "pdb_resnum": 133,
+      "icode": "",
+      "uniprot_pos": 131,
+      "resname": "LEU",
+      "n_missing": 3,
+      "missing_atoms": "CD1;CD2;CG"
+    },
+    {
+      "chain": "A",
+      "pdb_resnum": 134,
+      "icode": "",
+      "uniprot_pos": 132,
+      "resname": "GLN",
+      "n_missing": 4,
+      "missing_atoms": "CD;CG;NE2;OE1"
+    },
+    {
+      "chain": "A",
+      "pdb_resnum": 135,
+      "icode": "",
+      "uniprot_pos": 133,
+      "resname": "GLN",
+      "n_missing": 4,
+      "missing_atoms": "CD;CG;NE2;OE1"
+    },
+    {
+      "chain": "A",
+      "pdb_resnum": 140,
+      "icode": "",
+      "uniprot_pos": 138,
+      "resname": "LYS",
+      "n_missing": 3,
+      "missing_atoms": "CD;CE;NZ"
+    },
+    {
+      "chain": "A",
+      "pdb_resnum": 141,
+      "icode": "",
+      "uniprot_pos": 139,
+      "resname": "ILE",
+      "n_missing": 1,
+      "missing_atoms": "CD1"
+    },
+    {
+      "chain": "A",
+      "pdb_resnum": 151,
+      "icode": "",
+      "uniprot_pos": 149,
+      "resname": "ARG",
+      "n_missing": 6,
+      "missing_atoms": "CD;CG;CZ;NE;NH1;NH2"
+    },
+    {
+      "chain": "A",
+      "pdb_resnum": 243,
+      "icode": "",
+      "uniprot_pos": 241,
+      "resname": "GLN",
+      "n_missing": 2,
+      "missing_atoms": "NE2;OE1"
+    },
+    {
+      "chain": "A",
+      "pdb_resnum": 244,
+      "icode": "",
+      "uniprot_pos": 242,
+      "resname": "GLN",
+      "n_missing": 4,
+      "missing_atoms": "CD;CG;NE2;OE1"
+    }
+  ],
+  "api": {
+    "pose_from_pdb": true,
+    "create_score_function": true,
+    "FastRelax": true,
+    "MinMover": true,
+    "PackRotamersMover": true,
+    "MutateResidue": true,
+    "TaskFactory": true,
+    "PreventRepackingRLT": true,
+    "OperateOnResidueSubset": true,
+    "NeighborhoodResidueSelector": true,
+    "ResidueIndexSelector": true,
+    "NotResidueSelector": true,
+    "MoveMap": true
+  },
+  "summary": [
+    {
+      "variant": "WT",
+      "uniprot_pos": "",
+      "pdb_pos": "",
+      "n_iter": 3,
+      "ddg_rosetta": 0.778,
+      "ddg_stability": -0.778,
+      "sd": 1.347,
+      "mean_d_fa_rep": 1.194
+    },
+    {
+      "variant": "K18N",
+      "uniprot_pos": 18,
+      "pdb_pos": 20,
+      "n_iter": 3,
+      "ddg_rosetta": 5.718,
+      "ddg_stability": -5.718,
+      "sd": 1.347,
+      "mean_d_fa_rep": -0.599
+    },
+    {
+      "variant": "L54R",
+      "uniprot_pos": 54,
+      "pdb_pos": 56,
+      "n_iter": 3,
+      "ddg_rosetta": 26.295,
+      "ddg_stability": -26.295,
+      "sd": 0.0,
+      "mean_d_fa_rep": 5.487
+    },
+    {
+      "variant": "D165V",
+      "uniprot_pos": 165,
+      "pdb_pos": 167,
+      "n_iter": 3,
+      "ddg_rosetta": 6.501,
+      "ddg_stability": -6.501,
+      "sd": 0.0,
+      "mean_d_fa_rep": 1.191
+    },
+    {
+      "variant": "A168D",
+      "uniprot_pos": 168,
+      "pdb_pos": 170,
+      "n_iter": 3,
+      "ddg_rosetta": 17.798,
+      "ddg_stability": -17.798,
+      "sd": 0.0,
+      "mean_d_fa_rep": 1.995
+    },
+    {
+      "variant": "A171P",
+      "uniprot_pos": 171,
+      "pdb_pos": 173,
+      "n_iter": 3,
+      "ddg_rosetta": 46.652,
+      "ddg_stability": -46.652,
+      "sd": 0.0,
+      "mean_d_fa_rep": 7.781
+    },
+    {
+      "variant": "L172H",
+      "uniprot_pos": 172,
+      "pdb_pos": 174,
+      "n_iter": 3,
+      "ddg_rosetta": 4.867,
+      "ddg_stability": -4.867,
+      "sd": 0.0,
+      "mean_d_fa_rep": -0.959
+    },
+    {
+      "variant": "Y231N",
+      "uniprot_pos": 231,
+      "pdb_pos": 233,
+      "n_iter": 3,
+      "ddg_rosetta": 8.708,
+      "ddg_stability": -8.708,
+      "sd": 0.0,
+      "mean_d_fa_rep": -1.911
+    }
+  ]
+}

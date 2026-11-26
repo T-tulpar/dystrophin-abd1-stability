@@ -1,0 +1,278 @@
+wt,uniprot_pos,alt,hgvs_p,source,clinvar_sig,clinvar_stars,n_submitters,known_panel,pdb_resnum
+R,13,G,p.Arg13Gly,clinvar,-,0,1,,15
+R,13,K,p.Arg13Lys,clinvar,Benign,1,2,,15
+R,13,S,p.Arg13Ser,clinvar,Uncertain significance,1,1,,15
+D,15,H,p.Asp15His,clinvar,Conflicting classifications of pathogenicity,1,5,,17
+K,18,N,p.Lys18Asn,literature+clinvar,Uncertain significance,1,1,YES,20
+T,20,P,p.Thr20Pro,clinvar,Uncertain significance,0,1,,22
+K,23,I,p.Lys23Ile,clinvar,Uncertain significance,0,1,,25
+W,24,C,p.Trp24Cys,clinvar,Uncertain significance,1,1,,26
+W,24,R,p.Trp24Arg,clinvar,Uncertain significance,1,1,,26
+V,25,A,p.Val25Ala,clinvar,Uncertain significance,2,5,,27
+N,26,D,p.Asn26Asp,clinvar,Conflicting classifications of pathogenicity,1,3,,28
+N,26,H,p.Asn26His,clinvar,Uncertain significance,1,1,,28
+N,26,K,p.Asn26Lys,clinvar,Conflicting classifications of pathogenicity,1,6,,28
+N,26,S,p.Asn26Ser,clinvar,-,0,1,,28
+A,27,E,p.Ala27Glu,clinvar,Uncertain significance,2,4,,29
+A,27,P,p.Ala27Pro,clinvar,Conflicting classifications of pathogenicity,1,4,,29
+A,27,V,p.Ala27Val,clinvar,Uncertain significance,2,3,,29
+Q,28,E,p.Gln28Glu,clinvar,Uncertain significance,1,1,,30
+Q,28,P,p.Gln28Pro,clinvar,Uncertain significance,1,1,,30
+F,29,L,p.Phe29Leu,clinvar,Uncertain significance,1,2,,31
+K,31,E,p.Lys31Glu,clinvar,Uncertain significance,2,3,,33
+K,31,R,p.Lys31Arg,clinvar,-,0,1,,33
+F,32,L,p.Phe32Leu,clinvar,Uncertain significance,1,1,,34
+F,32,S,p.Phe32Ser,clinvar,Uncertain significance,1,2,,34
+G,33,R,p.Gly33Arg,clinvar,Uncertain significance,0,1,,35
+K,34,E,p.Lys34Glu,clinvar,Uncertain significance,2,3,,36
+Q,35,P,p.Gln35Pro,clinvar,Uncertain significance,2,5,,37
+H,36,L,p.His36Leu,clinvar,Uncertain significance,1,1,,38
+H,36,P,p.His36Pro,clinvar,Uncertain significance,0,1,,38
+I,37,N,p.Ile37Asn,clinvar,Uncertain significance,1,1,,39
+L,40,F,p.Leu40Phe,clinvar,Uncertain significance,1,1,,42
+L,40,H,p.Leu40His,clinvar,Uncertain significance,1,1,,42
+L,40,V,p.Leu40Val,clinvar,Uncertain significance,1,1,,42
+F,41,V,p.Phe41Val,clinvar,Uncertain significance,2,2,,43
+S,42,N,p.Ser42Asn,clinvar,Conflicting classifications of pathogenicity,1,2,,44
+D,43,Y,p.Asp43Tyr,clinvar,-,0,1,,45
+L,44,P,p.Leu44Pro,clinvar,Uncertain significance,1,1,,46
+D,46,V,p.Asp46Val,clinvar,Conflicting classifications of pathogenicity,1,3,,48
+G,47,A,p.Gly47Ala,clinvar,Uncertain significance,2,2,,49
+G,47,R,p.Gly47Arg,clinvar,Uncertain significance,1,1,,49
+G,47,V,p.Gly47Val,clinvar,-,0,1,,49
+G,47,W,p.Gly47Trp,clinvar,Uncertain significance,2,3,,49
+R,48,K,p.Arg48Lys,clinvar,Likely benign,1,1,,50
+R,49,C,p.Arg49Cys,clinvar,Conflicting classifications of pathogenicity,1,8,,51
+R,49,H,p.Arg49His,clinvar,Conflicting classifications of pathogenicity,1,6,,51
+L,50,F,p.Leu50Phe,clinvar,Uncertain significance,0,1,,52
+L,50,H,p.Leu50His,clinvar,Uncertain significance,2,2,,52
+L,50,P,p.Leu50Pro,clinvar,Uncertain significance,1,1,,52
+L,51,P,p.Leu51Pro,clinvar,Uncertain significance,2,2,,53
+D,52,G,p.Asp52Gly,clinvar,Uncertain significance,0,1,,54
+L,54,R,p.Leu54Arg,literature+clinvar,Pathogenic,0,1,YES,56
+E,55,K,p.Glu55Lys,clinvar,Uncertain significance,1,1,,57
+G,56,V,p.Gly56Val,clinvar,Uncertain significance,1,1,,58
+L,57,P,p.Leu57Pro,clinvar,Uncertain significance,2,3,,59
+L,57,R,p.Leu57Arg,clinvar,Conflicting classifications of pathogenicity,1,3,,59
+T,58,I,p.Thr58Ile,clinvar,Uncertain significance,1,1,,60
+T,58,K,p.Thr58Lys,clinvar,Uncertain significance,0,1,,60
+P,63,S,p.Pro63Ser,clinvar,Uncertain significance,1,1,,65
+P,63,T,p.Pro63Thr,clinvar,Uncertain significance,1,1,,65
+K,64,E,p.Lys64Glu,clinvar,-,0,1,,66
+K,64,I,p.Lys64Ile,clinvar,Uncertain significance,1,1,,66
+K,64,T,p.Lys64Thr,clinvar,Uncertain significance,1,2,,66
+E,65,D,p.Glu65Asp,clinvar,Uncertain significance,1,1,,67
+E,65,K,p.Glu65Lys,clinvar,Uncertain significance,1,1,,67
+E,65,Q,p.Glu65Gln,clinvar,Uncertain significance,1,1,,67
+G,67,R,p.Gly67Arg,clinvar,Uncertain significance,2,3,,69
+R,70,G,p.Arg70Gly,clinvar,Uncertain significance,1,1,,72
+H,72,Y,p.His72Tyr,clinvar,Uncertain significance,1,1,,74
+A,73,T,p.Ala73Thr,clinvar,Uncertain significance,0,1,,75
+L,74,P,p.Leu74Pro,clinvar,Uncertain significance,2,3,,76
+N,75,S,p.Asn75Ser,clinvar,Uncertain significance,1,2,,77
+N,76,K,p.Asn76Lys,clinvar,-,0,1,,78
+N,76,S,p.Asn76Ser,clinvar,Uncertain significance,0,1,,78
+V,77,D,p.Val77Asp,clinvar,Uncertain significance,2,2,,79
+K,79,E,p.Lys79Glu,clinvar,Uncertain significance,1,1,,81
+L,81,Q,p.Leu81Gln,clinvar,Uncertain significance,1,1,,83
+R,82,L,p.Arg82Leu,clinvar,Uncertain significance,1,2,,84
+R,82,P,p.Arg82Pro,clinvar,Uncertain significance,2,4,,84
+R,82,Q,p.Arg82Gln,clinvar,Conflicting classifications of pathogenicity,1,3,,84
+R,82,W,p.Arg82Trp,clinvar,Conflicting classifications of pathogenicity,1,4,,84
+V,83,F,p.Val83Phe,clinvar,Uncertain significance,1,1,,85
+V,83,I,p.Val83Ile,clinvar,Conflicting classifications of pathogenicity,1,4,,85
+Q,85,R,p.Gln85Arg,clinvar,Uncertain significance,2,3,,87
+N,86,K,p.Asn86Lys,clinvar,Uncertain significance,1,1,,88
+N,86,S,p.Asn86Ser,clinvar,Uncertain significance,1,1,,88
+N,87,S,p.Asn87Ser,clinvar,Uncertain significance,2,3,,89
+V,89,A,p.Val89Ala,clinvar,Uncertain significance,2,4,,91
+V,89,D,p.Val89Asp,clinvar,Uncertain significance,1,1,,91
+V,89,I,p.Val89Ile,clinvar,Uncertain significance,1,1,,91
+D,90,H,p.Asp90His,clinvar,Uncertain significance,0,1,,92
+D,90,N,p.Asp90Asn,clinvar,Uncertain significance,1,2,,92
+V,92,E,p.Val92Glu,clinvar,Uncertain significance,2,2,,94
+N,93,D,p.Asn93Asp,clinvar,Uncertain significance,2,2,,95
+N,93,S,p.Asn93Ser,clinvar,-,0,1,,95
+I,94,T,p.Ile94Thr,clinvar,Uncertain significance,2,3,,96
+G,95,V,p.Gly95Val,clinvar,Uncertain significance,2,4,,97
+S,96,N,p.Ser96Asn,clinvar,Uncertain significance,2,3,,98
+T,97,A,p.Thr97Ala,clinvar,Uncertain significance,1,1,,99
+T,97,N,p.Thr97Asn,clinvar,-,0,1,,99
+D,98,G,p.Asp98Gly,clinvar,Uncertain significance,2,2,,100
+I,99,T,p.Ile99Thr,clinvar,Uncertain significance,2,2,,101
+I,99,V,p.Ile99Val,clinvar,Conflicting classifications of pathogenicity,1,10,,101
+V,100,I,p.Val100Ile,clinvar,Conflicting classifications of pathogenicity,1,5,,102
+V,100,L,p.Val100Leu,clinvar,Uncertain significance,1,1,,102
+G,102,R,p.Gly102Arg,clinvar,Uncertain significance,1,1,,104
+G,102,V,p.Gly102Val,clinvar,-,0,1,,104
+N,103,S,p.Asn103Ser,clinvar,Uncertain significance,1,1,,105
+H,104,L,p.His104Leu,clinvar,Likely benign,1,1,,106
+H,104,Y,p.His104Tyr,clinvar,Uncertain significance,2,3,,106
+K,105,I,p.Lys105Ile,clinvar,Uncertain significance,1,1,,107
+L,106,V,p.Leu106Val,clinvar,Uncertain significance,2,2,,108
+T,107,P,p.Thr107Pro,clinvar,Uncertain significance,1,1,,109
+T,107,S,p.Thr107Ser,clinvar,Uncertain significance,1,1,,109
+L,108,P,p.Leu108Pro,clinvar,Likely pathogenic,1,1,,110
+G,109,A,p.Gly109Ala,clinvar,Likely benign,1,2,,111
+G,109,R,p.Gly109Arg,clinvar,Uncertain significance,1,2,,111
+G,109,S,p.Gly109Ser,clinvar,Uncertain significance,1,1,,111
+L,110,F,p.Leu110Phe,clinvar,Uncertain significance,1,1,,112
+I,111,L,p.Ile111Leu,clinvar,Uncertain significance,1,2,,113
+I,111,N,p.Ile111Asn,clinvar,Uncertain significance,1,1,,113
+W,112,L,p.Trp112Leu,clinvar,Likely pathogenic,1,1,,114
+N,113,S,p.Asn113Ser,clinvar,Likely benign,1,1,,115
+I,114,V,p.Ile114Val,clinvar,-,0,1,,116
+I,115,V,p.Ile115Val,clinvar,Uncertain significance,0,1,,117
+W,118,C,p.Trp118Cys,clinvar,Uncertain significance,1,1,,120
+W,118,L,p.Trp118Leu,clinvar,-,0,1,,120
+W,118,R,p.Trp118Arg,clinvar,Uncertain significance,2,2,,120
+K,121,N,p.Lys121Asn,clinvar,Uncertain significance,0,1,,123
+N,122,S,p.Asn122Ser,clinvar,Uncertain significance,2,2,,124
+N,122,T,p.Asn122Thr,clinvar,Uncertain significance,2,4,,124
+V,123,I,p.Val123Ile,clinvar,Uncertain significance,2,5,,125
+M,124,I,p.Met124Ile,clinvar,Uncertain significance,0,1,,126
+M,124,V,p.Met124Val,clinvar,Uncertain significance,1,1,,126
+K,125,I,p.Lys125Ile,clinvar,Uncertain significance,1,1,,127
+K,125,T,p.Lys125Thr,clinvar,Uncertain significance,1,1,,127
+N,126,D,p.Asn126Asp,clinvar,Uncertain significance,1,1,,128
+N,126,S,p.Asn126Ser,clinvar,Uncertain significance,1,1,,128
+N,126,T,p.Asn126Thr,clinvar,Uncertain significance,1,1,,128
+N,126,Y,p.Asn126Tyr,clinvar,Uncertain significance,1,1,,128
+I,127,L,p.Ile127Leu,clinvar,Uncertain significance,1,1,,129
+I,127,V,p.Ile127Val,clinvar,Conflicting classifications of pathogenicity,1,2,,129
+A,129,T,p.Ala129Thr,clinvar,Uncertain significance,1,1,,131
+Q,132,R,p.Gln132Arg,clinvar,Conflicting classifications of pathogenicity,1,4,,134
+Q,133,E,p.Gln133Glu,clinvar,Uncertain significance,1,1,,135
+Q,133,H,p.Gln133His,clinvar,Uncertain significance,2,2,,135
+Q,133,P,p.Gln133Pro,clinvar,,,,,135
+T,134,N,p.Thr134Asn,clinvar,Uncertain significance,1,1,,136
+T,134,S,p.Thr134Ser,clinvar,Uncertain significance,1,1,,136
+N,135,S,p.Asn135Ser,clinvar,Likely benign,2,3,,137
+N,135,T,p.Asn135Thr,clinvar,Uncertain significance,1,1,,137
+S,136,G,p.Ser136Gly,clinvar,Uncertain significance,1,1,,138
+E,137,D,p.Glu137Asp,clinvar,Uncertain significance,0,1,,139
+K,138,E,p.Lys138Glu,clinvar,Uncertain significance,1,1,,140
+K,138,N,p.Lys138Asn,clinvar,Uncertain significance,1,1,,140
+I,139,T,p.Ile139Thr,clinvar,Uncertain significance,2,2,,141
+L,140,F,p.Leu140Phe,clinvar,Uncertain significance,0,1,,142
+L,140,R,p.Leu140Arg,clinvar,Conflicting classifications of pathogenicity,1,2,,142
+L,140,V,p.Leu140Val,clinvar,Likely benign,1,1,,142
+S,142,C,p.Ser142Cys,clinvar,Uncertain significance,2,2,,144
+S,142,G,p.Ser142Gly,clinvar,Uncertain significance,1,1,,144
+W,143,C,p.Trp143Cys,clinvar,Uncertain significance,1,1,,145
+W,143,L,p.Trp143Leu,clinvar,Uncertain significance,2,3,,145
+R,145,G,p.Arg145Gly,clinvar,Uncertain significance,1,1,,147
+R,145,P,p.Arg145Pro,clinvar,Pathogenic/Likely pathogenic,2,5,,147
+R,145,Q,p.Arg145Gln,clinvar,Conflicting classifications of pathogenicity,1,7,,147
+S,147,P,p.Ser147Pro,clinvar,Uncertain significance,1,1,,149
+T,148,A,p.Thr148Ala,clinvar,Uncertain significance,1,1,,150
+T,148,P,p.Thr148Pro,clinvar,Uncertain significance,1,1,,150
+R,149,C,p.Arg149Cys,clinvar,Conflicting classifications of pathogenicity,1,3,,151
+R,149,H,p.Arg149His,clinvar,Uncertain significance,2,6,,151
+R,149,L,p.Arg149Leu,clinvar,Uncertain significance,1,1,,151
+R,149,P,p.Arg149Pro,clinvar,Uncertain significance,1,2,,151
+R,149,S,p.Arg149Ser,clinvar,Conflicting classifications of pathogenicity,1,3,,151
+N,150,H,p.Asn150His,clinvar,Uncertain significance,2,2,,152
+P,152,L,p.Pro152Leu,clinvar,Uncertain significance,1,1,,154
+Q,153,R,p.Gln153Arg,clinvar,Conflicting classifications of pathogenicity,1,3,,155
+N,155,S,p.Asn155Ser,clinvar,Uncertain significance,2,4,,157
+V,156,G,p.Val156Gly,clinvar,Uncertain significance,0,1,,158
+V,156,I,p.Val156Ile,clinvar,Uncertain significance,1,1,,158
+I,157,L,p.Ile157Leu,clinvar,Uncertain significance,1,1,,159
+I,157,M,p.Ile157Met,clinvar,Uncertain significance,0,1,,159
+N,158,H,p.Asn158His,clinvar,Conflicting classifications of pathogenicity,1,3,,160
+N,158,I,p.Asn158Ile,clinvar,Uncertain significance,1,1,,160
+N,158,K,p.Asn158Lys,clinvar,Uncertain significance,1,1,,160
+N,158,T,p.Asn158Thr,clinvar,Uncertain significance,1,1,,160
+T,160,N,p.Thr160Asn,clinvar,Conflicting classifications of pathogenicity,1,4,,162
+T,160,P,p.Thr160Pro,clinvar,Uncertain significance,1,1,,162
+T,161,S,p.Thr161Ser,clinvar,-,0,1,,163
+S,162,R,p.Ser162Arg,clinvar,-,0,1,,164
+W,163,L,p.Trp163Leu,clinvar,Uncertain significance,2,2,,165
+W,163,R,p.Trp163Arg,clinvar,Uncertain significance,1,1,,165
+W,163,S,p.Trp163Ser,clinvar,Uncertain significance,1,1,,165
+S,164,C,p.Ser164Cys,clinvar,Uncertain significance,0,1,,166
+D,165,V,p.Asp165Val,literature+clinvar,Uncertain significance,1,2,YES,167
+D,165,Y,p.Asp165Tyr,clinvar,Uncertain significance,2,2,,167
+G,166,V,p.Gly166Val,clinvar,Conflicting classifications of pathogenicity,1,3,,168
+A,168,D,p.Ala168Asp,literature+clinvar,Uncertain significance,1,2,YES,170
+A,168,G,p.Ala168Gly,clinvar,Uncertain significance,1,1,,170
+A,171,P,p.Ala171Pro,literature+clinvar,Likely pathogenic,1,1,YES,173
+L,172,H,p.L172H,literature,,,,YES,174
+L,172,V,p.Leu172Val,clinvar,Conflicting classifications of pathogenicity,1,3,,174
+S,175,R,p.Ser175Arg,clinvar,Uncertain significance,1,1,,177
+H,176,Q,p.His176Gln,clinvar,Uncertain significance,2,2,,178
+R,177,K,p.Arg177Lys,clinvar,Uncertain significance,1,1,,179
+R,177,M,p.Arg177Met,clinvar,-,0,1,,179
+R,177,S,p.Arg177Ser,clinvar,Uncertain significance,0,1,,179
+R,177,T,p.Arg177Thr,clinvar,-,0,1,,179
+P,178,S,p.Pro178Ser,clinvar,Uncertain significance,1,1,,180
+N,184,S,p.Asn184Ser,clinvar,Uncertain significance,1,1,,186
+S,185,N,p.Ser185Asn,clinvar,Conflicting classifications of pathogenicity,1,4,,187
+V,187,L,p.Val187Leu,clinvar,Uncertain significance,1,1,,189
+Q,189,K,p.Gln189Lys,clinvar,Uncertain significance,1,1,,191
+Q,190,E,p.Gln190Glu,clinvar,Uncertain significance,1,1,,192
+S,191,L,p.Ser191Leu,clinvar,Uncertain significance,2,2,,193
+A,192,V,p.Ala192Val,clinvar,Uncertain significance,0,1,,194
+T,193,I,p.Thr193Ile,clinvar,Uncertain significance,1,1,,195
+Q,194,H,p.Gln194His,clinvar,Uncertain significance,1,1,,196
+Q,194,R,p.Gln194Arg,clinvar,Uncertain significance,1,1,,196
+R,195,L,p.Arg195Leu,clinvar,Uncertain significance,0,1,,197
+E,197,K,p.Glu197Lys,clinvar,Uncertain significance,2,2,,199
+A,199,E,p.Ala199Glu,clinvar,Uncertain significance,2,2,,201
+A,199,P,p.Ala199Pro,clinvar,Uncertain significance,1,1,,201
+N,201,I,p.Asn201Ile,clinvar,Uncertain significance,2,2,,203
+N,201,S,p.Asn201Ser,clinvar,Uncertain significance,1,1,,203
+A,203,G,p.Ala203Gly,clinvar,Uncertain significance,1,1,,205
+A,203,P,p.Ala203Pro,clinvar,Uncertain significance,1,1,,205
+R,204,G,p.Arg204Gly,clinvar,Uncertain significance,1,1,,206
+R,204,S,p.Arg204Ser,clinvar,Uncertain significance,1,2,,206
+Y,205,C,p.Tyr205Cys,clinvar,Uncertain significance,1,1,,207
+Q,206,H,p.Gln206His,clinvar,Uncertain significance,2,2,,208
+Q,206,P,p.Gln206Pro,clinvar,Uncertain significance,1,1,,208
+G,208,A,p.Gly208Ala,clinvar,Uncertain significance,1,1,,210
+I,209,T,p.Ile209Thr,clinvar,Conflicting classifications of pathogenicity,1,8,,211
+I,209,V,p.Ile209Val,clinvar,Uncertain significance,1,1,,211
+E,210,D,p.Glu210Asp,clinvar,Conflicting classifications of pathogenicity,1,2,,212
+K,211,Q,p.Lys211Gln,clinvar,Uncertain significance,1,1,,213
+L,212,V,p.Leu212Val,clinvar,Uncertain significance,1,1,,214
+D,214,N,p.Asp214Asn,clinvar,Uncertain significance,1,1,,216
+E,216,D,p.Glu216Asp,clinvar,Uncertain significance,0,1,,218
+D,217,A,p.Asp217Ala,clinvar,Uncertain significance,1,1,,219
+D,217,N,p.Asp217Asn,clinvar,Conflicting classifications of pathogenicity,1,2,,219
+D,217,Y,p.Asp217Tyr,clinvar,Uncertain significance,1,1,,219
+V,218,I,p.Val218Ile,clinvar,Uncertain significance,2,3,,220
+V,218,L,p.Val218Leu,clinvar,Uncertain significance,0,1,,220
+D,219,E,p.Asp219Glu,clinvar,Conflicting classifications of pathogenicity,1,3,,221
+D,219,H,p.Asp219His,clinvar,Uncertain significance,0,1,,221
+D,219,V,p.Asp219Val,clinvar,Uncertain significance,1,1,,221
+T,221,N,p.Thr221Asn,clinvar,Likely benign,1,1,,223
+P,223,L,p.Pro223Leu,clinvar,Uncertain significance,1,1,,225
+P,223,S,p.Pro223Ser,clinvar,Likely pathogenic,1,1,,225
+P,223,T,p.Pro223Thr,clinvar,Uncertain significance,0,1,,225
+K,225,E,p.Lys225Glu,clinvar,Uncertain significance,1,1,,227
+K,225,R,p.Lys225Arg,clinvar,Uncertain significance,0,1,,227
+S,227,C,p.Ser227Cys,clinvar,Likely benign,1,1,,229
+S,227,F,p.Ser227Phe,clinvar,Uncertain significance,1,2,,229
+I,228,L,p.Ile228Leu,clinvar,Uncertain significance,1,1,,230
+I,228,N,p.Ile228Asn,clinvar,Uncertain significance,2,4,,230
+I,228,V,p.Ile228Val,clinvar,Uncertain significance,2,2,,230
+M,230,I,p.Met230Ile,clinvar,Uncertain significance,1,1,,232
+M,230,K,p.Met230Lys,clinvar,Uncertain significance,1,1,,232
+M,230,R,p.Met230Arg,clinvar,Uncertain significance,1,1,,232
+M,230,T,p.Met230Thr,clinvar,Uncertain significance,1,1,,232
+Y,231,N,p.Tyr231Asn,literature+clinvar,Pathogenic,0,1,YES,233
+I,232,F,p.Ile232Phe,clinvar,Uncertain significance,1,1,,234
+I,232,L,p.Ile232Leu,clinvar,Conflicting classifications of pathogenicity,1,3,,234
+I,232,M,p.Ile232Met,clinvar,Benign/Likely benign,2,8,,234
+T,233,A,p.Thr233Ala,clinvar,Uncertain significance,2,3,,235
+T,233,I,p.Thr233Ile,clinvar,Uncertain significance,1,1,,235
+L,235,F,p.Leu235Phe,clinvar,Uncertain significance,1,1,,237
+L,235,H,p.Leu235His,clinvar,Uncertain significance,1,1,,237
+L,235,I,p.Leu235Ile,clinvar,Uncertain significance,1,2,,237
+L,235,V,p.Leu235Val,clinvar,Uncertain significance,1,1,,237
+Q,237,H,p.Gln237His,clinvar,Uncertain significance,2,4,,239
+V,238,I,p.Val238Ile,clinvar,Uncertain significance,0,1,,240
+L,239,F,p.Leu239Phe,clinvar,Uncertain significance,2,3,,241
+P,240,S,p.Pro240Ser,clinvar,Uncertain significance,1,1,,242
+P,240,T,p.Pro240Thr,clinvar,Uncertain significance,1,2,,242

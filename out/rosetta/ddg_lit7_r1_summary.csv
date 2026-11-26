@@ -1,0 +1,8 @@
+variant,uniprot_pos,pdb_pos,wt,mut,clinvar_sig,n_replicates,ddg_rosetta,ddg_stability,sd,mean_d_fa_rep,upper_bound
+A171P,171,173,A,P,,5,43.032,-43.032,3.625,10.743,True
+L54R,54,56,L,R,,5,22.399,-22.399,4.133,2.688,False
+A168D,168,170,A,D,,5,17.401,-17.401,0.435,3.142,False
+L172H,172,174,L,H,,5,8.668,-8.668,4.677,0.691,False
+Y231N,231,233,Y,N,,5,7.808,-7.808,0.415,-1.757,False
+D165V,165,167,D,V,,5,6.178,-6.178,0.135,1.031,False
+K18N,18,20,K,N,,5,1.151,-1.151,1.101,-0.265,False

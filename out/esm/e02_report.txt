@@ -1,0 +1,80 @@
+==============================================================================
+LOAD
+==============================================================================
+Rosetta      253 rows   (ddg_clin277_v3_summary.csv)
+ThermoMPNN  4389 rows, 231 positions
+ESM-2       4389 rows, 231 positions
+
+[screen] dropped 2 numerical failures -> 251 clinical variants
+         G47W     ddg 1565.5  mean_d_fa_rep 2534.7
+         S162R    ddg 72.8  mean_d_fa_rep 46.8
+[merge] Rosetta     251/251 matched
+[merge] ThermoMPNN  251/251 matched
+[merge] ESM2        251/251 matched
+[merge] 251 variants with all three predictions
+
+==============================================================================
+PAIRWISE AGREEMENT  (Spearman, n = 251)
+==============================================================================
+                    Rosetta    ThermoMPNN          ESM2
+Rosetta                   -         0.737         0.653
+ThermoMPNN            0.737             -         0.691
+ESM2                  0.653         0.691             -
+
+permutation p for each pair (0.0010 is the 1/1001 floor -> p < 0.002):
+  Rosetta     vs ThermoMPNN  rho +0.737   p 0.0010
+  Rosetta     vs ESM2        rho +0.653   p 0.0010
+  ThermoMPNN  vs ESM2        rho +0.691   p 0.0010
+
+on the seven literature variants only:
+  Rosetta     vs ThermoMPNN  rho +0.750   (n=7)
+  Rosetta     vs ESM2        rho +0.643   (n=7)
+  ThermoMPNN  vs ESM2        rho +0.321   (n=7)
+
+==============================================================================
+CLINICAL CLASS PROFILE  (median percentile rank; 0.5 = average variant)
+==============================================================================
+class           n      Rosetta   ThermoMPNN         ESM2   consensus
+Benign         10        0.255        0.171        0.197       0.244
+Conflicting    27        0.474        0.490        0.450       0.452
+VUS           191        0.502        0.506        0.502       0.471
+P/LP            7        0.888        0.980        0.912       0.927
+Unknown        16        0.584        0.554        0.582       0.505
+
+==============================================================================
+AUC LADDER  (the FIRST-named class is the positive class)
+==============================================================================
+comparison                                  Rosetta ThermoMPNN       ESM2  consensus
+VUS vs Benign                                 0.715      0.797      0.707      0.775
+P/LP vs VUS (all)                             0.844      0.934      0.890      0.916
+P/LP vs VUS (panel removed)                   0.853      0.893      0.847      0.891
+P/LP vs Benign                                0.971      1.000      1.000      1.000
+
+CI and p for the two hardest rungs:
+  VUS vs Benign        Rosetta     AUC 0.715  [0.549, 0.863]  p 0.0121
+  VUS vs Benign        ThermoMPNN  AUC 0.797  [0.659, 0.908]  p 0.0004
+  VUS vs Benign        ESM2        AUC 0.707  [0.572, 0.843]  p 0.0116
+  VUS vs Benign        consensus   AUC 0.775  [0.623, 0.900]  p 0.0014
+  P/LP vs VUS          Rosetta     AUC 0.844  [0.708, 0.959]  p 0.0007
+  P/LP vs VUS          ThermoMPNN  AUC 0.934  [0.810, 0.997]  p 0.0001
+  P/LP vs VUS          ESM2        AUC 0.890  [0.796, 0.960]  p 0.0002
+  P/LP vs VUS          consensus   AUC 0.916  [0.825, 0.995]  p 0.0001
+
+==============================================================================
+Gly/Pro CROSS-CHECK  (mean percentile rank within the clinical set)
+==============================================================================
+backbone-special: 34 of 251
+
+subset                       n      Rosetta   ThermoMPNN         ESM2
+backbone-special            34        0.813        0.705        0.755
+  of which upper_bound      25        0.929        0.836        0.798
+upper_bound (all)           30        0.891        0.785        0.751
+other variants             217        0.453        0.470        0.462
+
+Rosetta and ThermoMPNN share the 9D58 backbone; ESM-2 does not.  If the
+inflation were purely a rigid-backbone artefact, only the first two would
+be high and ESM-2 would sit near 0.5.  A graded pattern
+Rosetta > ThermoMPNN > ESM-2 means the inflation is real but partial:
+all three still rank these variants above the median.
+
+[plot] out/esm/e02_corr.png

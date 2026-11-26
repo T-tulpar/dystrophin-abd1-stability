@@ -1,0 +1,22 @@
+[pdb] 232 residues, PDB 13..244
+[seq] position 188 patched S -> C (C188S construct)
+[seq] YEREDVQKKTFTKWVNAQFS...TSLFQVLPQQ  (len 232)
+[model] loading esm2_t33_650M_UR50D (first run downloads ~2.5 GB)
+[model] running on cuda
+[raw] 4408 predictions over 232 positions
+[filter] dropped 19 substitutions at UniProt 188
+
+[sign] the seven characterized substitutions (LLR; negative = deleterious):
+  K18N   UniProt   18  LLR -4.180
+  L54R   UniProt   54  LLR -9.914
+  D165V  UniProt  165  LLR -11.251
+  A168D  UniProt  168  LLR -12.225
+  A171P  UniProt  171  LLR -12.275
+  L172H  UniProt  172  LLR -10.691
+  Y231N  UniProt  231  LLR -9.645
+[sign] VERDICT: 7/7 negative -> negative LLR means deleterious. ddg = -LLR.
+[sign] most deleterious by LLR: A171P (-12.275)
+
+[out] out/esm/ddg_esm.csv: 4389 rows over 231 positions
+      llr: min -15.905  median -4.117  max +7.062
+      ddg: positive = destabilizing (project convention)

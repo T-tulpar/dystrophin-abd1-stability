@@ -1,0 +1,4 @@
+variant,uniprot_pos,pdb_pos,wt,mut,iteration,seed_wt,seed_mut,energy_wt,energy_mut,ddg_rosetta
+WT,,,,,1,20260101,20265101,-841.6627,-841.4179,0.2447
+L54R,54,56,L,R,1,20260101,20260101,-841.6627,-816.1096,25.5531
+Y231N,231,233,Y,N,1,20260101,20260101,-841.4174,-833.066,8.3514
