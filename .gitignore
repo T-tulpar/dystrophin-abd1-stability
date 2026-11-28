@@ -4,43 +4,79 @@
 # POLICY: results are committed, heavy/regenerable raw data is not.
 # Anyone cloning this repo can inspect every number the poster is built from
 # without running PyRosetta, ThermoMPNN or ESM-2.
+#
+# TWO EXCEPTIONS to "results are committed":
+#   1. FoldX — nothing FoldX-related is committed: not the binary, not
+#      rotabase.txt, not the .fxout tables, not the structures it writes.
+#      The academic licence is single-copy, non-transferable and term-limited,
+#      so the software is not redistributable. (Publishing the numbers
+#      themselves would be permitted; the whole arm is kept out of the repo
+#      for simplicity. To commit FoldX results later, delete section 6.)
+#   2. Structure files — no .pdb and no .cif is ever committed (section 4).
+#      A clone must run scripts/00_fetch_structures.py before anything can be
+#      reproduced. The SHA-256 of every structure is recorded in out/*/meta
+#      files, so the exact input is still verifiable.
 # ============================================================================
 
-# ---------- 1. bulk raw downloads -------------------------------------------------
+# ---------- 1. bulk raw downloads ------------------------------------------
 # ClinVar bulk file (~460 MB). It sits at the REPO ROOT, not in raw/, so the
 # pattern deliberately has no directory prefix and matches the file anywhere.
 # Re-downloaded by scripts/02_collect.py.
 variant_summary.txt.gz
 variant_summary.txt.gz.ok
 
-# ---------- 2. third-party clones -------------------------------------------------
+# ---------- 2. third-party clones ------------------------------------------
 # ThermoMPNN is a full git clone (~280 MB, with its own .git). Re-clonable.
 ThermoMPNN/
 
-# ---------- 3. model weights ------------------------------------------------------
+# ---------- 3. model weights -----------------------------------------------
 # ThermoMPNN checkpoint (~38 MB), third-party licence.
 models/
 *.pt
 *.pth
 *.ckpt
 
-# ---------- 4. mmCIF --------------------------------------------------------------
-# The PDB versions are committed; the mmCIF is redundant.
-structures/*.cif
-structures/*.cif.gz
+# ---------- 4. structures (NOTHING here is committed) ----------------------
+# No .pdb and no .cif, anywhere in the tree. This covers the deposited
+# structures, the prepared monomer, Rosetta relaxed poses, FoldX repaired
+# structures and any tool that writes a PDB into its work directory.
+# Re-obtained by: scripts/00_fetch_structures.py + scripts/01_structure_prep.py
+*.pdb
+*.ent
+*.cif
+*.cif.gz
 
-# ---------- 5. intermediate Rosetta poses -----------------------------------------
-# Inputs to the ddG, not results.
+# ---------- 5. intermediate tool scratch (inputs, not results) -------------
+# Rosetta relaxed poses: inputs to the ddG, not results.
 out/rosetta/relaxed/
+# Aggrescan3D work trees: the tool's own scratch (input/output PDB, PNG/SVG
+# plots, tmp/). The parsed per-residue table out/aggrescan/*.csv IS committed.
+out/aggrescan/work/
+# Local smoke-test sandbox from `aggrescan -i 2gb1 -w test_run`.
+test_run/
 
-# ---------- 6. run logs -----------------------------------------------------------
+# ---------- 6. FoldX — NEVER COMMITTED -------------------------------------
+# Licence: single copy, non-transferable, expires 2026-12-31. The binary and
+# rotabase.txt must not leave this machine through git.
+tools/foldx/
+foldx_*
+rotabase.txt
+rotabase*
+FoldX*.tar.gz
+FoldX*.zip
+foldx*.tar.gz
+foldx*.zip
+# FoldX raw output tables (Dif_, Average_, Raw_, PdbList_)
+*.fxout
+out/foldx/
+
+# ---------- 7. run logs ----------------------------------------------------
 logs/
 *.log
 
-# ---------- 7. python / editor / OS -----------------------------------------------
+# ---------- 8. python / editor / OS ----------------------------------------
 __pycache__/
-*.pyc
-*.pyo
+*.py[cod]
 .ipynb_checkpoints/
 .venv/
 venv/
