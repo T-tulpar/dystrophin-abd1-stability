@@ -1,0 +1,36 @@
+# h08_render_max.cxc — statistic = max
+# Sequential white->red: the values are one-sided, blue would be meaningless.
+# Each panel uses its own observed range.
+
+close session
+open /home/tulpari/abd1_project/out/figures/render_tm_max.pdb
+open /home/tulpari/abd1_project/out/figures/render_esm2_max.pdb
+
+set bgColor white
+lighting soft
+graphics silhouettes true
+hide atoms
+show cartoon
+
+# #1 = ThermoMPNN: range 0.15 -> 4.24
+color byattribute bfactor palette white:red range 0.15,4.24 #1
+# #2 = ESM-2: range 1.09 -> 15.90
+color byattribute bfactor palette white:red range 1.09,15.90 #2
+
+# seven literature variants, PDB numbering: 20,56,167,170,173,174,233
+show #1:20,56,167,170,173,174,233 atoms
+style #1:20,56,167,170,173,174,233 sphere
+color #1:20,56,167,170,173,174,233 #1f3b73
+
+show #2:20,56,167,170,173,174,233 atoms
+style #2:20,56,167,170,173,174,233 sphere
+color #2:20,56,167,170,173,174,233 #1f3b73
+
+view
+
+# render one panel at a time
+# hide #2 models
+# save /home/tulpari/abd1_project/out/figures/panel_tm_max.png width 1600 height 1400 supersample 3
+# hide #1 models
+# show #2 models
+# save /home/tulpari/abd1_project/out/figures/panel_esm2_max.png width 1600 height 1400 supersample 3

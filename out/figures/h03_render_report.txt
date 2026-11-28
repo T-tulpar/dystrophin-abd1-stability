@@ -1,0 +1,22 @@
+====================================================================
+B-FACTOR RANGES AND CHOSEN SCALES
+====================================================================
+
+[diff] 9D58_chainA_diff.pdb
+       B range -3.170 .. +2.810   median -0.070   negative values 992/1830
+       anchor zero    -> scale -3.20 .. +3.20
+
+[tm] 9D58_chainA_thermompnn.pdb
+       B range -0.360 .. +2.800   median +0.990   negative values 54/1830
+       anchor median  -> scale -0.91 .. +2.89
+
+[esm2] 9D58_chainA_esm2.pdb
+       B range -1.340 .. +11.600   median +4.115   negative values 93/1830
+       anchor median  -> scale -3.38 .. +11.62
+
+[out] out/figures/h03_render.cxc
+[use]  chimerax out/figures/h03_render.cxc
+       or inside ChimeraX:  open out/figures/h03_render.cxc
+[note] the save lines are commented out. Uncomment one, hide the other two
+       models, run, repeat. If your ChimeraX rejects `supersample`, drop
+       that keyword — it only affects antialiasing.

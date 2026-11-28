@@ -1,0 +1,45 @@
+======================================================================
+STRUCTURE FIGURE — step C, raw values
+======================================================================
+[pdb] 232 residues, PDB 13..244
+
+[anchors] literature positions, PDB numbering derived then verified
+  K18N   UniProt   18 -> PDB   20  WT K  ok
+  L54R   UniProt   54 -> PDB   56  WT L  ok
+  D165V  UniProt  165 -> PDB  167  WT D  ok
+  A168D  UniProt  168 -> PDB  170  WT A  ok
+  A171P  UniProt  171 -> PDB  173  WT A  ok
+  L172H  UniProt  172 -> PDB  174  WT L  ok
+  Y231N  UniProt  231 -> PDB  233  WT Y  ok
+
+[ThermoMPNN] 231 positions
+          mean ddG -0.362 .. +2.799   sorted-at-0 10 of 231
+          colour range for this panel: -0.36 -> 2.80 (white -> red)
+
+[ESM-2] 231 positions
+          mean ddG -1.335 .. +11.595   sorted-at-0 11 of 231
+          colour range for this panel: -1.34 -> 11.60 (white -> red)
+
+[test] where do the seven literature positions sit in each ranking?
+       percentile computed for TESTING only, never used for colour
+  A168D  ThermoMPNN pct=0.65   ESM-2 pct=0.90
+  A171P  ThermoMPNN pct=0.89   ESM-2 pct=0.91
+  D165V  ThermoMPNN pct=0.52   ESM-2 pct=0.92
+  K18N   ThermoMPNN pct=0.24   ESM-2 pct=0.48
+  L172H  ThermoMPNN pct=0.90   ESM-2 pct=0.88
+  L54R   ThermoMPNN pct=0.96   ESM-2 pct=0.61
+  Y231N  ThermoMPNN pct=0.90   ESM-2 pct=0.97
+
+       ThermoMPNN 4/7 variants in the top quartile of positions
+       ESM-2      5/7 variants in the top quartile of positions
+
+!! WARNING: fewer than 5 of 7 land in the fragile quartile in at least one
+!! panel. The sentence 'the known variants sit in the fragile core' would be
+!! weakly supported. Render to look, but do not frame it that way.
+
+[write] render_tm.pdb  1830 atoms, B = mean ddG per position (ThermoMPNN)
+[write] render_esm2.pdb  1830 atoms, B = mean ddG per position (ESM-2)
+
+[out] /home/tulpari/abd1_project/out/figures/h08_render.cxc
+[caption must state] the two panels use independent colour ranges; they show
+                     the same pattern, not the same absolute colour.

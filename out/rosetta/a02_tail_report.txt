@@ -1,0 +1,28 @@
+========================================================================
+IS THE TAIL THE UPPER-BOUND ARTEFACT?
+========================================================================
+[flag] upper_bound True: 30   False: 221
+[flag] Rosetta range of the flagged set: 5.6 .. 44.5 REU
+[flag] median 25.4 REU
+
+[tail] variants above 20 REU: 25
+[tail]   of which flagged:     22
+[tail]   of which NOT flagged: 3
+           G47R       50.6 REU   wt=G alt=R   Gly->X
+           G67R       42.2 REU   wt=G alt=R   Gly->X
+           S227F      30.6 REU   wt=S alt=F
+[tail]   of the unflagged tail, Gly->X: 2/3
+
+[tail] The flag is defined on Dfa_rep > 5, i.e. steric clash. §7.4 shows that
+       Gly->X is penalised through p_aa_pp and fa_dun, not fa_rep — so a
+       Dfa_rep-based flag under-detects the glycine mechanism and over-detects
+       the proline one.
+
+[rho] all            +0.737  (n=251)
+[rho] upper_bound=F  +0.689  (n=221)
+[rho] upper_bound=T  +0.490  (n=30)  <- low power, not a statistic to quote
+[delta] removing the flagged set moves rho by -0.048
+Small delta -> the tail is not suppressing the correlation and the figure must
+say so. Large delta -> the artefact was doing real damage.
+
+[out] out/rosetta/a02_tail.png

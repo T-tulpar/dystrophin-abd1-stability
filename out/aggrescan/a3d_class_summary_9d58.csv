@@ -1,6 +1,0 @@
-tag,class,n,median_a3d_window_mean,median_a3d_position_pct,perm_p
-9d58,P/LP,7,-0.3547,95.7,p = 0.075
-9d58,Conflicting,27,-0.9469,41.8,p = 0.219
-9d58,VUS,191,-0.7936,55.2,p = 0.483
-9d58,Benign,10,-0.5433,59.3,p = 0.225
-9d58,Unknown,16,-0.7981,40.1,p = 0.931

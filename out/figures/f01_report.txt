@@ -1,0 +1,58 @@
+========================================================================
+HEADLINE FIGURES (v2)
+========================================================================
+[load] out/esm/e02_merged.csv: 251 variants
+       Benign      10
+       Conflicting 27
+       VUS         191
+       P/LP        7
+       Unknown     16
+
+f01  AUC ladder — shown in the figure
+     P/LP vs VUS                 Rosetta    0.844  [0.718, 0.959]  n=198
+     P/LP vs VUS                 ThermoMPNN 0.934  [0.822, 0.997]  n=198
+     P/LP vs VUS                 ESM2       0.890  [0.795, 0.962]  n=198
+     P/LP vs VUS                 consensus  0.916  [0.819, 0.992]  n=198
+     VUS vs Benign               Rosetta    0.715  [0.550, 0.858]  n=201
+     VUS vs Benign               ThermoMPNN 0.797  [0.663, 0.910]  n=201
+     VUS vs Benign               ESM2       0.707  [0.575, 0.837]  n=201
+     VUS vs Benign               consensus  0.775  [0.637, 0.895]  n=201
+
+f01  supplementary rungs — report table only, not plotted
+     (P/LP vs Benign compares the two extremes and separates completely at
+      the ML arms with n = 7 vs 10; the panel-removed rung is a robustness
+      check. Neither belongs in the headline figure.)
+     P/LP vs Benign              Rosetta    0.971  [0.867, 1.000]  n=17
+     P/LP vs Benign              ThermoMPNN 1.000  [1.000, 1.000]  n=17  <- complete separation
+     P/LP vs Benign              ESM2       1.000  [1.000, 1.000]  n=17  <- complete separation
+     P/LP vs Benign              consensus  1.000  [1.000, 1.000]  n=17  <- complete separation
+     P/LP vs VUS, panel removed  Rosetta    0.853  [0.691, 0.979]  n=195
+     P/LP vs VUS, panel removed  ThermoMPNN 0.893  [0.679, 1.000]  n=195
+     P/LP vs VUS, panel removed  ESM2       0.847  [0.697, 0.954]  n=195
+     P/LP vs VUS, panel removed  consensus  0.891  [0.751, 1.000]  n=195
+
+f03  ranked strip
+     Rosetta    P/LP percentiles [0.6  0.67 0.8  0.89 0.95 0.97 0.99]
+                Benign range 0.02-0.73
+     ThermoMPNN P/LP percentiles [0.64 0.93 0.97 0.98 0.98 1.   1.  ]
+                Benign range 0.00-0.63
+     ESM2       P/LP percentiles [0.67 0.84 0.91 0.91 0.92 0.95 1.  ]
+                Benign range 0.08-0.57
+
+f04  energy-term resolution
+     fa_rep      delta supplied:  d_fa_rep
+     cart_bonded computed:        cart_bonded_mut - cart_bonded_wt
+     omega       computed:        omega_mut - omega_wt
+     fa_dun      computed:        fa_dun_mut - fa_dun_wt
+     p_aa_pp     computed:        p_aa_pp_mut - p_aa_pp_wt
+     fa_sol      computed:        fa_sol_mut - fa_sol_wt
+     fa_atr      computed:        fa_atr_mut - fa_atr_wt
+
+     Gly→X   n=14   fa_rep=+5.55  cart_bonded=+0.34  omega=+1.25  fa_dun=+5.42  p_aa_pp=+2.23  fa_sol=-1.30  fa_atr=+3.57
+     X→P     n=20   fa_rep=+10.74  cart_bonded=+7.90  omega=+4.02  fa_dun=+1.24  p_aa_pp=+1.22  fa_sol=-2.19  fa_atr=+5.37
+     other   n=217  fa_rep=+0.04  cart_bonded=-0.75  omega=+0.13  fa_dun=+0.99  p_aa_pp=+0.39  fa_sol=-0.69  fa_atr=+3.22
+     L54R    n=1    fa_rep=-0.73  cart_bonded=-2.50  omega=+0.67  fa_dun=+6.10  p_aa_pp=+0.01  fa_sol=+9.19  fa_atr=+5.23
+
+[out] out/figures/f01_auc_ladder.png
+[out] out/figures/f03_ranked_strip.png
+      f02 removed — replaced by am02_fig1_stratification.png

@@ -1,0 +1,44 @@
+====================================================================
+ABD1 DESTABILIZATION MAP — ThermoMPNN
+====================================================================
+[pdb] 232 residues, PDB 13..244
+
+[anchors] literature positions verified against the structure
+  7/7 verified, PDB 20..233
+
+[profile] 231 positions, mean ddG over 19 substitutions
+          range -0.362 .. +2.799
+          colour scale -0.36 (blue) -> 2.80 (red)
+
+====================================================================
+WHERE IS THE CLUSTER?
+====================================================================
+[boundary] the only documented landmark is the Gln134-Asn137
+           linker (Streeter 2025). CH1/CH2 boundaries are NOT derived, so
+           nothing finer than 'N of linker' / 'C of linker' is stated here.
+
+[literature variants]
+  K18N     18   N of linker   z-rank 0.24
+  L54R     54   N of linker   z-rank 0.96
+  D165V   165   C of linker   z-rank 0.52
+  A168D   168   C of linker   z-rank 0.65
+  A171P   171   C of linker   z-rank 0.89
+  L172H   172   C of linker   z-rank 0.90
+  Y231N   231   C of linker   z-rank 0.90
+  -> 2 N of the linker, 5 C of the linker, 0 in the linker itself
+
+[span] grouping the seven positions by gaps larger than 10 residues:
+  18-18: K18N  (1 variants, 1 residues)
+  54-54: L54R  (1 variants, 1 residues)
+  165-172: D165V, A168D, A171P, L172H  (4 variants, 8 residues)
+  231-231: Y231N  (1 variants, 1 residues)
+
+[top 20 fragile positions] [183, 99, 141, 24, 151, 47, 173, 163, 186, 54, 232, 114, 166, 51, 111, 218, 223, 239, 29, 81]
+  N of linker    9 of 20
+  linker         0 of 20
+  C of linker   11 of 20
+
+[write] render_thermompnn.pdb  1830 atoms
+
+[out] /home/tulpari/abd1_project/out/figures/render_structure.cxc
+[use] chimerax /home/tulpari/abd1_project/out/figures/render_structure.cxc

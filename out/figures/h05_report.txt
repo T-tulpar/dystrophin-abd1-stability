@@ -1,0 +1,9 @@
+======================================================================
+PATHOGENICITY HEATMAP
+======================================================================
+[data] 4389 substitutions over 231 positions
+[class] {'pathogenic': 2756, 'benign': 1008, 'ambiguous': 625}
+[grid] 20 substitutions x 231 positions = 4620 cells, 4389 filled
+
+[out] h05_grid.png   full 20 x 231 categorical map
+[out] h05_strip.png  per-position ddG track + class composition

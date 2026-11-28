@@ -1,0 +1,19 @@
+======================================================================
+ALPHAMISSENSE FIGURES
+======================================================================
+[data] 251 clinical variants with an AlphaMissense score, 191 of them VUS
+
+fig 1  VUS stratification (raw medians, the figure uses percentiles)
+       Rosetta    benign=3.127 (n=69)  ambiguous=5.044 (n=25)  pathogenic=10.089 (n=97)
+       ThermoMPNN benign=0.317 (n=69)  ambiguous=0.910 (n=25)  pathogenic=1.401 (n=97)
+       ESM-2      benign=1.061 (n=69)  ambiguous=2.470 (n=25)  pathogenic=6.311 (n=97)
+
+fig 2  30 clinical variants are AlphaMissense-pathogenic but fall below our median
+       D15H, D98G, E65D, E65Q, G109A, G109R, G109S, G95V, H72Y, K121N, K225E, K64I, L106V, L110F, L140V, L50F, M230I, N93D, P240S, P240T, R13G, R13S, R177M, R195L, S227C, S227F, T107S, T233I, V100L, V92E
+
+fig 3  43.4% benign, 40.4% pathogenic over all substitutions
+       within our 191 VUS: 50.8% called pathogenic
+
+[out] out/alphamissense/am02_fig1_stratification.png
+[out] out/alphamissense/am02_fig2_agreement.png
+[out] out/alphamissense/am02_fig3_baserate.png

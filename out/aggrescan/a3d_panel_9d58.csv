@@ -1,8 +1,0 @@
-variant,uniprot_pos,pdb_resnum,wt,alt,tag,cls,known_panel,a3d_at_position,a3d_position_pct,a3d_window_mean,a3d_window_max,truncated_sidechain
-Y231N,231,233,Y,N,9d58,P/LP,YES,0.0,95.7,0.0,0.0,
-A171P,171,173,A,P,9d58,P/LP,YES,0.0,95.7,-0.2205,0.0,
-D165V,165,167,D,V,9d58,VUS,YES,-1.6758,22.4,-0.297,0.1629,
-A168D,168,170,A,D,9d58,VUS,YES,0.0,95.7,-0.3077,0.0,
-L172H,172,174,L,H,9d58,Unknown,YES,0.0,95.7,-0.345,0.0,
-L54R,54,56,L,R,9d58,P/LP,YES,0.0,95.7,-0.4207,0.0,
-K18N,18,20,K,N,9d58,VUS,YES,-2.0156,11.2,-1.1489,0.0,

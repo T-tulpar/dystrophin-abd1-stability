@@ -1,4 +1,4 @@
-# Copyright 2023 DeepMind Technologies Limited
+uniprot_id	protein_variant	am_pathogenicity	am_class
 P11532	M1A	0.5505	ambiguous
 P11532	M1C	0.395	ambiguous
 P11532	M1D	0.8368	pathogenic

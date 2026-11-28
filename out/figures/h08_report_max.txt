@@ -1,0 +1,55 @@
+========================================================================
+STRUCTURE FIGURE — per-position statistic: MAX
+========================================================================
+[pdb] 232 residues, PDB 13..244
+
+[anchors] literature positions, PDB numbering derived then verified
+  7/7 anchors verified (PDB 20..233)
+
+[ThermoMPNN] 231 positions, statistic = max
+          values +0.155 .. +4.245   negative 0/231
+          colour range: 0.15 -> 4.24 (white -> red)
+
+[ESM-2] 231 positions, statistic = max
+          values +1.086 .. +15.905   negative 0/231
+          colour range: 1.09 -> 15.90 (white -> red)
+
+========================================================================
+TEST 1 — variant level: where does each variant's OWN ddG sit?
+         (among all 4,389 substitutions; no position statistic involved)
+========================================================================
+  K18N   ThermoMPNN pct=0.511 (ddg +0.89)   ESM-2 pct=0.506 (ddg +4.18)
+  L54R   ThermoMPNN pct=0.958 (ddg +2.92)   ESM-2 pct=0.888 (ddg +9.91)
+  D165V  ThermoMPNN pct=0.699 (ddg +1.51)   ESM-2 pct=0.943 (ddg +11.25)
+  A168D  ThermoMPNN pct=0.851 (ddg +2.24)   ESM-2 pct=0.972 (ddg +12.23)
+  A171P  ThermoMPNN pct=0.997 (ddg +3.61)   ESM-2 pct=0.974 (ddg +12.28)
+  L172H  ThermoMPNN pct=0.901 (ddg +2.54)   ESM-2 pct=0.923 (ddg +10.69)
+  Y231N  ThermoMPNN pct=0.973 (ddg +3.07)   ESM-2 pct=0.873 (ddg +9.64)
+
+       ThermoMPNN 5/7 variants in the top quartile of ALL substitutions
+       ESM-2      6/7 variants in the top quartile of ALL substitutions
+
+========================================================================
+TEST 2 — position level: where does each variant's POSITION sit?
+         (statistic = max; for max this test is partly circular)
+========================================================================
+  K18N   ThermoMPNN pct=0.39   ESM-2 pct=0.39
+  L54R   ThermoMPNN pct=0.97   ESM-2 pct=0.68
+  D165V  ThermoMPNN pct=0.32   ESM-2 pct=0.87
+  A168D  ThermoMPNN pct=0.49   ESM-2 pct=0.81
+  A171P  ThermoMPNN pct=0.97   ESM-2 pct=0.82
+  L172H  ThermoMPNN pct=0.89   ESM-2 pct=0.92
+  Y231N  ThermoMPNN pct=0.96   ESM-2 pct=0.94
+
+       ThermoMPNN 4/7 positions in the top quartile
+       ESM-2      5/7 positions in the top quartile
+
+!! The max-based position test is partly self-fulfilling: the variant being
+!! tested is one of the 19 substitutions that produce its position's maximum.
+!! Quote the TEST 1 numbers, not these.
+
+[write] render_tm_max.pdb  1830 atoms, B = max ddG per position (ThermoMPNN)
+[write] render_esm2_max.pdb  1830 atoms, B = max ddG per position (ESM-2)
+
+[out] /home/tulpari/abd1_project/out/figures/h08_render_max.cxc
+[use] chimerax /home/tulpari/abd1_project/out/figures/h08_render_max.cxc

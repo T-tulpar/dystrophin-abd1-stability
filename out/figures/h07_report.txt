@@ -1,0 +1,8 @@
+====================================================================
+POSITION-LEVEL COUPLING
+====================================================================
+[data] 231 positions
+[rho] mean ddG vs fraction pathogenic: +0.475
+       positions with a P/LP variant     rho = -0.075  (n=7)
+       positions without                 rho = +0.464  (n=224)
+[out] out/figures/h07_position_coupling.png
