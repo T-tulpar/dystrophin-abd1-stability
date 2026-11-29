@@ -82,3 +82,10 @@ __pycache__/
 venv/
 .DS_Store
 Thumbs.db
+
+# ---------- FoldX scratch (results are the CSVs in out/foldx/) ----------
+out/foldx/work/
+out/foldx/repaired/
+out/foldx/shard*/
+out/aggrescan/work/
+test_run/
