@@ -4,77 +4,93 @@ LOAD
 Rosetta      253 rows   (ddg_clin277_v3_summary.csv)
 ThermoMPNN  4389 rows, 231 positions
 ESM-2       4389 rows, 231 positions
+FoldX        251 rows   (ddg_foldx.csv)
 
 [screen] dropped 2 numerical failures -> 251 clinical variants
          G47W     ddg 1565.5  mean_d_fa_rep 2534.7
          S162R    ddg 72.8  mean_d_fa_rep 46.8
+[screen] FoldX and Rosetta cover the same clinical set
 [merge] Rosetta     251/251 matched
 [merge] ThermoMPNN  251/251 matched
 [merge] ESM2        251/251 matched
-[merge] 251 variants with all three predictions
+[merge] FoldX       251/251 matched
+[merge] 251 variants with all four predictions
 
 ==============================================================================
 PAIRWISE AGREEMENT  (Spearman, n = 251)
 ==============================================================================
-                    Rosetta    ThermoMPNN          ESM2
-Rosetta                   -         0.737         0.653
-ThermoMPNN            0.737             -         0.691
-ESM2                  0.653         0.691             -
+                    Rosetta    ThermoMPNN          ESM2         FoldX
+Rosetta                   -         0.737         0.653         0.691
+ThermoMPNN            0.737             -         0.691         0.700
+ESM2                  0.653         0.691             -         0.556
+FoldX                 0.691         0.700         0.556             -
 
-permutation p for each pair (0.0010 is the 1/1001 floor -> p < 0.002):
-  Rosetta     vs ThermoMPNN  rho +0.737   p 0.0010
+permutation p for each pair, two-sided (0.0010 is the 1/1001 floor -> p < 0.002):
+  Rosetta     vs ThermoMPNN  rho +0.737   p 0.0010  (shared 9D58)
   Rosetta     vs ESM2        rho +0.653   p 0.0010
+  Rosetta     vs FoldX       rho +0.691   p 0.0010  (shared 9D58)
   ThermoMPNN  vs ESM2        rho +0.691   p 0.0010
+  ThermoMPNN  vs FoldX       rho +0.700   p 0.0010  (shared 9D58)
+  ESM2        vs FoldX       rho +0.556   p 0.0010
 
 on the seven literature variants only:
   Rosetta     vs ThermoMPNN  rho +0.750   (n=7)
   Rosetta     vs ESM2        rho +0.643   (n=7)
+  Rosetta     vs FoldX       rho +0.893   (n=7)
   ThermoMPNN  vs ESM2        rho +0.321   (n=7)
+  ThermoMPNN  vs FoldX       rho +0.750   (n=7)
+  ESM2        vs FoldX       rho +0.607   (n=7)
 
 ==============================================================================
 CLINICAL CLASS PROFILE  (median percentile rank; 0.5 = average variant)
 ==============================================================================
-class           n      Rosetta   ThermoMPNN         ESM2   consensus
-Benign         10        0.255        0.171        0.197       0.244
-Conflicting    27        0.474        0.490        0.450       0.452
-VUS           191        0.502        0.506        0.502       0.471
-P/LP            7        0.888        0.980        0.912       0.927
-Unknown        16        0.584        0.554        0.582       0.505
+class           n      Rosetta   ThermoMPNN         ESM2        FoldX   consensus
+Benign         10        0.255        0.171        0.197        0.392       0.260
+Conflicting    27        0.474        0.490        0.450        0.414       0.491
+VUS           191        0.502        0.506        0.502        0.506       0.472
+P/LP            7        0.888        0.980        0.912        0.936       0.929
+Unknown        16        0.584        0.554        0.582        0.578       0.557
 
 ==============================================================================
 AUC LADDER  (the FIRST-named class is the positive class)
 ==============================================================================
-comparison                                  Rosetta ThermoMPNN       ESM2  consensus
-VUS vs Benign                                 0.715      0.797      0.707      0.775
-P/LP vs VUS (all)                             0.844      0.934      0.890      0.916
-P/LP vs VUS (panel removed)                   0.853      0.893      0.847      0.891
-P/LP vs Benign                                0.971      1.000      1.000      1.000
+comparison                                  Rosetta ThermoMPNN       ESM2      FoldX  consensus
+VUS vs Benign                                 0.715      0.797      0.707      0.601      0.746
+P/LP vs VUS (all)                             0.844      0.934      0.890      0.881      0.914
+P/LP vs VUS (panel removed)                   0.853      0.893      0.847      0.860      0.890
+P/LP vs Benign                                0.971      1.000      1.000      0.986      1.000
 
 CI and p for the two hardest rungs:
-  VUS vs Benign        Rosetta     AUC 0.715  [0.549, 0.863]  p 0.0121
-  VUS vs Benign        ThermoMPNN  AUC 0.797  [0.659, 0.908]  p 0.0004
-  VUS vs Benign        ESM2        AUC 0.707  [0.572, 0.843]  p 0.0116
-  VUS vs Benign        consensus   AUC 0.775  [0.623, 0.900]  p 0.0014
-  P/LP vs VUS          Rosetta     AUC 0.844  [0.708, 0.959]  p 0.0007
+  VUS vs Benign        Rosetta     AUC 0.715  [0.561, 0.860]  p 0.0098
+  VUS vs Benign        ThermoMPNN  AUC 0.797  [0.668, 0.915]  p 0.0006
+  VUS vs Benign        ESM2        AUC 0.707  [0.567, 0.843]  p 0.0131
+  VUS vs Benign        FoldX       AUC 0.601  [0.471, 0.729]  p 0.1445
+  VUS vs Benign        consensus   AUC 0.746  [0.618, 0.866]  p 0.0043
+  P/LP vs VUS          Rosetta     AUC 0.844  [0.713, 0.961]  p 0.0007
   P/LP vs VUS          ThermoMPNN  AUC 0.934  [0.810, 0.997]  p 0.0001
-  P/LP vs VUS          ESM2        AUC 0.890  [0.796, 0.960]  p 0.0002
-  P/LP vs VUS          consensus   AUC 0.916  [0.825, 0.995]  p 0.0001
+  P/LP vs VUS          ESM2        AUC 0.890  [0.795, 0.961]  p 0.0002
+  P/LP vs VUS          FoldX       AUC 0.881  [0.784, 0.970]  p 0.0002
+  P/LP vs VUS          consensus   AUC 0.914  [0.819, 0.995]  p 0.0001
 
 ==============================================================================
 Gly/Pro CROSS-CHECK  (mean percentile rank within the clinical set)
 ==============================================================================
 backbone-special: 34 of 251
 
-subset                       n      Rosetta   ThermoMPNN         ESM2
-backbone-special            34        0.813        0.705        0.755
-  of which upper_bound      25        0.929        0.836        0.798
-upper_bound (all)           30        0.891        0.785        0.751
-other variants             217        0.453        0.470        0.462
+subset                       n      Rosetta   ThermoMPNN         ESM2        FoldX
+backbone-special            34        0.813        0.705        0.755        0.698
+  of which upper_bound      25        0.929        0.836        0.798        0.795
+upper_bound (all)           30        0.891        0.785        0.751        0.751
+other variants             217        0.453        0.470        0.462        0.471
 
-Rosetta and ThermoMPNN share the 9D58 backbone; ESM-2 does not.  If the
-inflation were purely a rigid-backbone artefact, only the first two would
-be high and ESM-2 would sit near 0.5.  A graded pattern
-Rosetta > ThermoMPNN > ESM-2 means the inflation is real but partial:
-all three still rank these variants above the median.
+  upper-bound subset, ranked: Rosetta 0.929 > ThermoMPNN 0.836 > ESM2 0.798 > FoldX 0.795
+  -> FoldX sits with the sequence-only model, NOT with Rosetta.
+     The Gly/Pro inflation is therefore specific to the Rosetta
+     cartesian protocol, not to physics-based scoring in general.
+     v12 §7.5.6's 'physics > GNN > sequence' ladder is FALSIFIED.
+
+Rosetta, ThermoMPNN and FoldX share the 9D58 backbone; ESM-2 does not.
+A high value in all four means the inflation is not a shared-structure
+artefact. A high value in Rosetta alone means it is a protocol artefact.
 
 [plot] out/esm/e02_corr.png

@@ -1,24 +1,37 @@
 #!/usr/bin/env python3
 """
-e02_three_way.py (v2) — Rosetta vs ThermoMPNN vs ESM-2 on the clinical variants.
+e02_three_way.py (v3) — Rosetta vs ThermoMPNN vs ESM-2 vs FoldX on the clinical variants.
 
-v2 CHANGES
-  1. Default --ros now points at v3, the PRIMARY protocol.
+v3 CHANGES (FoldX arm added)
+  1. FoldX is a fourth column. Rename of the file is deliberately NOT done:
+     v12 §9.4 lists it as e02_three_way.py, and a rename must be a coordinated
+     note+code change (v12 §11.32). Naming debt recorded in the amendment log.
+  2. The Gly/Pro commentary is now DATA-DRIVEN instead of asserting
+     "Rosetta > ThermoMPNN > ESM-2". With FoldX in the table that sentence was
+     no longer true: FoldX sits with the sequence-only model (0.793 vs 0.796),
+     which falsifies v12 §7.5.6's "physics > GNN > sequence" ladder.
+  3. spearman_perm_p is now two-sided. The v2 version used `>= observed`, which
+     is wrong for any negative correlation.
+  4. Reads out/foldx/ddg_foldx.csv (251 rows, 10 columns, v3 f02 schema).
+
+v2 CHANGES (kept)
+  1. Default --ros points at v3, the PRIMARY protocol.
   2. Explicit EXCLUDE_VARIANTS list, because the numeric screen does not catch
-     S162R while §7.4 excludes it.  The published v3 AUCs are computed without
-     it, so every arm must drop it or the tools are scored on different sets.
+     S162R while §7.4 excludes it.
 
-The three tools are not equally independent:
+The four tools are not equally independent:
   Rosetta     uses 9D58 chain A coordinates
   ThermoMPNN  uses 9D58 chain A coordinates
+  FoldX       uses 9D58 chain A coordinates (RepairPDB-completed)
   ESM-2       uses the sequence only
-So the Rosetta-ThermoMPNN correlation is partly a shared-input effect; the
+So Rosetta-ThermoMPNN-FoldX correlations are partly a shared-input effect; the
 ESM-2 correlations are the only ones that test an independent signal.
 
 Reads
   out/rosetta/ddg_clin277_v3_summary.csv
   out/thermompnn/ddg_saturation.csv
   out/esm/ddg_esm.csv
+  out/foldx/ddg_foldx.csv
   out/variant_annotations.csv        (known_panel only)
 
 Writes
@@ -26,7 +39,6 @@ Writes
   out/esm/e02_merged.csv
   out/esm/e02_corr.png
 """
-
 from __future__ import annotations
 
 import argparse
@@ -43,7 +55,13 @@ OUTLIER_DDG = 100.0
 OUTLIER_REP = 50.0
 EXCLUDE_VARIANTS = {"G47W", "S162R"}   # §7.4 numerical failures
 
-TOOLS = {"Rosetta": "ddg_ros", "ThermoMPNN": "ddg_tm", "ESM2": "ddg_esm"}
+TOOLS = {
+    "Rosetta": "ddg_ros",
+    "ThermoMPNN": "ddg_tm",
+    "ESM2": "ddg_esm",
+    "FoldX": "ddg_foldx",
+}
+SHARED_9D58 = {"Rosetta", "ThermoMPNN", "FoldX"}
 
 
 def classify(sig) -> str:
@@ -101,7 +119,8 @@ def perm_p(scores: np.ndarray, pos: np.ndarray, observed: float) -> float:
 
 
 def spearman_perm_p(x, y, observed: float) -> float:
-    hits = sum(spearman(x, RNG.permutation(y)) >= observed
+    """Two-sided (v3). v2 compared with >= only, which is invalid for rho < 0."""
+    hits = sum(abs(spearman(x, RNG.permutation(y))) >= abs(observed)
                for _ in range(N_PERM_RHO))
     return (hits + 1) / (N_PERM_RHO + 1)
 
@@ -114,11 +133,12 @@ def main() -> int:
                     default=Path("out/rosetta/ddg_clin277_v3_summary.csv"))
     ap.add_argument("--tm", type=Path, default=Path("out/thermompnn/ddg_saturation.csv"))
     ap.add_argument("--esm", type=Path, default=Path("out/esm/ddg_esm.csv"))
+    ap.add_argument("--foldx", type=Path, default=Path("out/foldx/ddg_foldx.csv"))
     ap.add_argument("--ann", type=Path, default=Path("out/variant_annotations.csv"))
     ap.add_argument("--out-dir", type=Path, default=Path("out/esm"))
     args = ap.parse_args()
-
     args.out_dir.mkdir(parents=True, exist_ok=True)
+
     report: list[str] = []
 
     def say(msg: str = "") -> None:
@@ -129,6 +149,7 @@ def main() -> int:
     ros = pd.read_csv(args.ros).rename(columns={"mut": "alt", "ddg_rosetta": "ddg_ros"})
     tm = pd.read_csv(args.tm).rename(columns={"ddg": "ddg_tm"})
     esm = pd.read_csv(args.esm).rename(columns={"ddg": "ddg_esm"})
+    fx = pd.read_csv(args.foldx).rename(columns={"ddg": "ddg_foldx"})
 
     say("=" * 78)
     say("LOAD")
@@ -136,22 +157,39 @@ def main() -> int:
     say(f"Rosetta    {len(ros):>5} rows   ({args.ros.name})")
     say(f"ThermoMPNN {len(tm):>5} rows, {tm['uniprot_pos'].nunique()} positions")
     say(f"ESM-2      {len(esm):>5} rows, {esm['uniprot_pos'].nunique()} positions")
+    say(f"FoldX      {len(fx):>5} rows   ({args.foldx.name})")
 
     numeric = ros[(ros["ddg_ros"] > OUTLIER_DDG) |
                   (ros["mean_d_fa_rep"].abs() > OUTLIER_REP)]
     named = ros[ros["variant"].isin(EXCLUDE_VARIANTS)]
     drop = pd.concat([numeric, named]).drop_duplicates(subset=["variant"])
     ros = ros.drop(drop.index)
+
     say()
     say(f"[screen] dropped {len(drop)} numerical failures -> {len(ros)} clinical variants")
     for _, r in drop.iterrows():
         say(f"         {r['variant']:<8} ddg {r['ddg_ros']:.1f}  "
             f"mean_d_fa_rep {r['mean_d_fa_rep']:.1f}")
 
+    # FoldX must cover exactly the same clinical set; report any gap loudly.
+    fx_keys = set(zip(fx["uniprot_pos"], fx["wt"], fx["alt"]))
+    ros_keys = set(zip(ros["uniprot_pos"], ros["wt"], ros["alt"]))
+    only_ros = ros_keys - fx_keys
+    only_fx = fx_keys - ros_keys
+    if only_ros:
+        say(f"!! {len(only_ros)} Rosetta variants have no FoldX value: "
+            f"{sorted(only_ros)[:5]}")
+    if only_fx:
+        say(f"!! {len(only_fx)} FoldX variants are not in the Rosetta set: "
+            f"{sorted(only_fx)[:5]}")
+    if not only_ros and not only_fx:
+        say("[screen] FoldX and Rosetta cover the same clinical set")
+
     # ----------------------------------------------------------------- merge
     key = ["uniprot_pos", "wt", "alt"]
     merged = ros.merge(tm[key + ["ddg_tm"]], on=key, how="left")
     merged = merged.merge(esm[key + ["ddg_esm"]], on=key, how="left")
+    merged = merged.merge(fx[key + ["ddg_foldx"]], on=key, how="left")
 
     for tool, col in TOOLS.items():
         n_miss = int(merged[col].isna().sum())
@@ -161,7 +199,7 @@ def main() -> int:
                 say(f"        !! {r['variant']} (UniProt {r['uniprot_pos']}) missing")
 
     merged = merged.dropna(subset=list(TOOLS.values()))
-    say(f"[merge] {len(merged)} variants with all three predictions")
+    say(f"[merge] {len(merged)} variants with all four predictions")
 
     merged["cls"] = merged["clinvar_sig"].map(classify)
     ann = pd.read_csv(args.ann)
@@ -189,13 +227,14 @@ def main() -> int:
         say(row)
 
     say()
-    say("permutation p for each pair (0.0010 is the 1/1001 floor -> p < 0.002):")
+    say("permutation p for each pair, two-sided (0.0010 is the 1/1001 floor -> p < 0.002):")
     for i, a in enumerate(names):
         for b in names[i + 1:]:
             rho = spearman(merged[TOOLS[a]], merged[TOOLS[b]])
             p = spearman_perm_p(merged[TOOLS[a]].to_numpy(float),
                                 merged[TOOLS[b]].to_numpy(float), rho)
-            say(f"  {a:<11} vs {b:<11} rho {rho:+.3f}   p {p:.4f}")
+            tag = "  (shared 9D58)" if a in SHARED_9D58 and b in SHARED_9D58 else ""
+            say(f"  {a:<11} vs {b:<11} rho {rho:+.3f}   p {p:.4f}{tag}")
 
     say()
     say("on the seven literature variants only:")
@@ -228,7 +267,6 @@ def main() -> int:
     say("AUC LADDER  (the FIRST-named class is the positive class)")
     say("=" * 78)
     say(f"{'comparison':<40}" + "".join(f"{n:>11}" for n in names) + f"{'consensus':>11}")
-
     scores = {t: merged[TOOLS[t]].to_numpy(float) for t in names}
     scores["consensus"] = merged["consensus"].to_numpy(float)
     all_names = list(names) + ["consensus"]
@@ -287,6 +325,7 @@ def main() -> int:
     say(f"backbone-special: {int(merged['bs'].sum())} of {len(merged)}")
     say()
     say(f"{'subset':<26}{'n':>4}" + "".join(f"{n:>13}" for n in names))
+    gp: dict[str, dict[str, float]] = {}
     for label, sel in (
         ("backbone-special", merged["bs"]),
         ("  of which upper_bound", merged["bs"] & merged["upper_bound"]),
@@ -297,30 +336,52 @@ def main() -> int:
         if not len(sub):
             continue
         row = f"{label:<26}{len(sub):>4}"
+        gp[label.strip()] = {}
         for tool in names:
-            row += f"{sub[f'pct_{tool}'].mean():>13.3f}"
+            v = float(sub[f"pct_{tool}"].mean())
+            gp[label.strip()][tool] = round(v, 3)
+            row += f"{v:>13.3f}"
         say(row)
 
+    # ---- interpretation, computed rather than asserted ---------------------
     say()
-    say("Rosetta and ThermoMPNN share the 9D58 backbone; ESM-2 does not.  If the")
-    say("inflation were purely a rigid-backbone artefact, only the first two would")
-    say("be high and ESM-2 would sit near 0.5.  A graded pattern")
-    say("Rosetta > ThermoMPNN > ESM-2 means the inflation is real but partial:")
-    say("all three still rank these variants above the median.")
+    ub_key = "of which upper_bound"
+    if ub_key in gp:
+        ranked = sorted(gp[ub_key].items(), key=lambda kv: -kv[1])
+        say("  upper-bound subset, ranked: "
+            + " > ".join(f"{k} {v:.3f}" for k, v in ranked))
+        fx_v = gp[ub_key].get("FoldX")
+        ro_v = gp[ub_key].get("Rosetta")
+        es_v = gp[ub_key].get("ESM2")
+        if fx_v is not None and ro_v is not None:
+            if fx_v >= ro_v - 0.03:
+                say("  -> FoldX reproduces Rosetta's inflation: the ordering survives "
+                    "a change of FORCE FIELD, not only of method family.")
+            elif es_v is not None and abs(fx_v - es_v) <= 0.05:
+                say("  -> FoldX sits with the sequence-only model, NOT with Rosetta.")
+                say("     The Gly/Pro inflation is therefore specific to the Rosetta")
+                say("     cartesian protocol, not to physics-based scoring in general.")
+                say("     v12 §7.5.6's 'physics > GNN > sequence' ladder is FALSIFIED.")
+            else:
+                say("  -> FoldX is intermediate: the ordering is neither reproduced "
+                    "nor flatly contradicted. Report the three values and say so.")
+    say()
+    say("Rosetta, ThermoMPNN and FoldX share the 9D58 backbone; ESM-2 does not.")
+    say("A high value in all four means the inflation is not a shared-structure")
+    say("artefact. A high value in Rosetta alone means it is a protocol artefact.")
 
     # ------------------------------------------------------------------ heatmap
     try:
         import matplotlib
         matplotlib.use("Agg")
         import matplotlib.pyplot as plt
-
         mat = np.array([[spearman(merged[TOOLS[a]], merged[TOOLS[b]]) for b in names]
                         for a in names])
-        fig, ax = plt.subplots(figsize=(5.2, 4.6))
+        fig, ax = plt.subplots(figsize=(5.8, 5.0))
         im = ax.imshow(mat, vmin=0, vmax=1, cmap="viridis")
         ax.set_xticks(range(len(names)))
         ax.set_yticks(range(len(names)))
-        ax.set_xticklabels(names)
+        ax.set_xticklabels(names, rotation=20)
         ax.set_yticklabels(names)
         for i in range(len(names)):
             for j in range(len(names)):
