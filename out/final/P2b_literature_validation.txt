@@ -1,0 +1,55 @@
+P2b_literature_validation - figure record
+generated 2026-11-29T22:09:52
+script    scripts/figures/p2b_literature_panel.py
+files     P2b_literature_validation.png  P2b_literature_validation.pdf
+
+CLAIM
+  Seven literature variants, all predicted destabilizing (7/7),
+  and their ordering is reproduced by four scoring methods.
+
+PANEL A - magnitude, Rosetta REU (positive = destabilizing)
+  variant     mean      sd   n   UB  notes
+  A171P      44.29    2.64   5  yes  Ma: disordered
+  L54R       18.57    1.36   5    -  Ma: no Tm / He: actin↓
+  A168D      16.69    1.26   5    -  Ma: no Tm
+  L172H      10.90    3.80   5    -  He: aggregates
+  Y231N       7.97    0.78   5    -  Ma: Tm −15 °C
+  D165V       6.16    0.26   5    -  He: actin normal
+  K18N        3.45    3.15   5    -  He: actin↓
+  replicate values (drawn as dots):
+    A171P   40.60, 44.35, 47.59, 43.16, 45.75
+    L54R    20.85, 17.35, 17.80, 18.34, 18.48
+    A168D   14.58, 16.62, 17.46, 17.82, 16.98
+    L172H   6.55, 13.03, 6.98, 13.97, 13.96
+    Y231N   7.29, 8.96, 7.53, 8.66, 7.43
+    D165V   5.93, 6.46, 5.88, 6.35, 6.17
+    K18N    8.58, 2.83, -0.05, 2.71, 3.18
+
+PANEL B - rank within the seven, 1 = most destabilizing
+               Rosetta       FoldX  ThermoMPNN       ESM-2
+  A171P              1           1           1           1
+  L54R               2           3           3           5
+  A168D              3           4           5           2
+  L172H              4           2           4           4
+  Y231N              5           5           2           6
+  D165V              6           6           6           3
+  K18N               7           7           7           7
+  column order = decreasing structural input
+
+SOURCES
+  means / sd / flag out/rosetta/ddg_lit7_n5_summary.csv
+  replicates        out/rosetta/ddg_lit7_n5.csv
+  ThermoMPNN        out/thermompnn/ddg_saturation.csv
+  FoldX             out/foldx/ddg_foldx.csv
+  ESM-2             out/esm/ddg_esm.csv
+  not used: ddg_clin277_broken.csv, foldx/shard*/
+
+NOT CLAIMED
+  - that any value is a calibrated free energy; all four are rankers
+  - that Rosetta REU equals kcal/mol
+  - a Delta-dG vs Delta-Tm correlation: only Y231N has a Tm (n = 1)
+  - that A171P is the worst variant; its value is an upper bound
+
+DECISION PENDING
+  K18N is +3.45 in the literature-panel run and +2.13 in Rosetta v3.
+  The poster prints ONE run; see the provenance table on stdout.

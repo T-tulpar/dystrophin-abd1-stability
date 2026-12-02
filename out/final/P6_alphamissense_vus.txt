@@ -1,0 +1,72 @@
+P6_alphamissense_vus - figure record
+generated 2026-11-30T03:03:46
+script    scripts/figures/p6_alphamissense_vus.py
+files     P6_alphamissense_vus.png  P6_alphamissense_vus.pdf
+canvas    24.0 x 17.2 cm   title 16.0  panel 12.0  axis 10.5  foot 8.5 pt
+
+LAYOUT FIXES
+  tick labels one line ('benign (n = 69)'); median row moved -0.30 ->
+  -0.21. Two-line tick labels and the median row occupied the same band.
+  subtitle split into two explicit lines: a single fig.text does not wrap
+  and ran off the right edge at 24 cm.
+  footer re-spaced; it was 0.25 cm above the lower panels' median row.
+
+CLAIM
+  Within the 191 VUS - variants with no clinical label - predicted
+  destabilization separates an external pathogenicity predictor's benign,
+  ambiguous and pathogenic calls.
+
+PANEL E REMOVED
+  The AUC version of the same data is carried by a sentence in the text.
+  Values are still computed and recorded below so that sentence stays
+  verifiable. Dropping the panel let the method panels grow to ~11 cm.
+
+SENTENCE FOR THE TEXT
+  'Ayni veri AUC dilinde de ayni yone gidiyor: VUS icinde
+   AlphaMissense-patojenik (n = 97) ile benign (n = 69) varyantlari
+   ayiran AUC dort yontemde 0.840-0.873 arasinda.'
+
+VUS n = 191   strata: benign 69, ambiguous 25, pathogenic 97
+
+MEDIAN ddG BY STRATUM (units differ by method)
+  Rosetta   [REU]
+    benign          3.127   IQR 1.445-5.825   n = 69
+    ambiguous       5.044   IQR 2.989-8.131   n = 25
+    pathogenic     10.089   IQR 6.195-17.077   n = 97
+    Kruskal-Wallis H = 59.32   p < 0.002   x3.2
+  FoldX   [kcal/mol]
+    benign          0.526   IQR -0.135-1.071   n = 69
+    ambiguous       0.614   IQR 0.034-1.960   n = 25
+    pathogenic      2.881   IQR 1.421-4.869   n = 97
+    Kruskal-Wallis H = 62.38   p < 0.002   x5.5
+  ThermoMPNN   [kcal/mol]
+    benign          0.317   IQR 0.095-0.635   n = 69
+    ambiguous       0.910   IQR 0.333-1.413   n = 25
+    pathogenic      1.401   IQR 0.884-2.401   n = 97
+    Kruskal-Wallis H = 60.86   p < 0.002   x4.4
+  ESM-2   [$-$LLR]
+    benign          1.061   IQR -0.143-2.317   n = 69
+    ambiguous       2.470   IQR 1.109-3.837   n = 25
+    pathogenic      6.311   IQR 4.414-8.766   n = 97
+    Kruskal-Wallis H = 76.06   p < 0.002   x6.0
+
+AUC WITHIN THE VUS (computed, not plotted)
+  Rosetta     0.840  [0.775, 0.895]  p < 0.002  n = 97 vs 69
+  FoldX       0.847  [0.788, 0.904]  p < 0.002  n = 97 vs 69
+  ThermoMPNN  0.847  [0.787, 0.901]  p < 0.002  n = 97 vs 69
+  ESM-2       0.873  [0.813, 0.924]  p < 0.002  n = 97 vs 69
+
+STATISTICS
+  Kruskal-Wallis with a permutation null, 5000 shuffles
+  (no scipy in this environment; ties handled by the permutation)
+  bootstrap 2000; AUC permutation 1000, TWO-SIDED
+
+NOT CLAIMED
+  - that AlphaMissense validates magnitudes; it validates direction on a
+    group, not individual variants, and not kcal/mol
+  - that it is selective here: 40.4% of all DMD substitutions and 51% of
+    our VUS are called pathogenic
+  - anything about the Conflicting class: AlphaMissense puts it with
+    Benign, our methods put it with VUS, and the data cannot separate the
+    two readings
+  - that disagreement would refute the hypothesis

@@ -1,0 +1,47 @@
+P3_class_distribution - figure record
+generated 2026-11-30T02:36:06
+script    scripts/figures/p3_class_distribution.py
+files     P3_class_distribution.png  P3_class_distribution.pdf
+canvas    24.0 x 14.5 cm   title 16.0  head 11.5  cell 12.5  foot 8.5 pt
+
+TITLE
+  Rendered title carries no panel ID: 'P3' is an internal label and the
+  poster reader never sees it. The stem keeps it for the file and this
+  record.
+
+CLAIM
+  Benign < Conflicting ~ VUS < P/LP holds in every method, and
+  Conflicting tracks VUS rather than Benign in all of them.
+
+TABLE (median percentile, 0.5 = median variant)
+                    n     Rosetta       FoldX  ThermoMPNN       ESM-2   spread
+  Benign           10       0.253       0.390       0.169       0.195    0.221
+  Conflicting      27       0.472       0.412       0.488       0.448    0.076
+  VUS             191       0.500       0.504       0.504       0.500    0.004
+  P/LP              7       0.886       0.934       0.978       0.910    0.092
+
+MONOTONIC ORDERING: 4 of 4 methods
+  test: Benign < min(Conflicting, VUS) and max(Conflicting, VUS) < P/LP
+  Conflicting and VUS are deliberately not ordered against each other.
+
+'YAYILIM' MEANS
+  max - min of the four method medians within a class. It measures how
+  much the METHODS disagree, not how widely variants spread inside a
+  class. The widest spread sits in the smallest class, which is why the
+  footer says the medians rest on few variants.
+
+ROSETTA MEDIAN ddG (REU, v3)
+  Benign            3.13
+  Conflicting       6.12
+  VUS               6.40
+  P/LP             19.57
+
+PERCENTILE DEFINITION
+  (average rank - 0.5) / n, within the 251 clinical variants.
+
+NOT CLAIMED
+  - the VUS-benign boundary (not significant in any protocol once
+    backbone-special variants are removed; FoldX fails outright)
+  - that these percentiles are comparable to any other scale; they are
+    ranks within this 251-variant set only
+  - a consensus/ensemble column (7 positives -> any weighting overfits)

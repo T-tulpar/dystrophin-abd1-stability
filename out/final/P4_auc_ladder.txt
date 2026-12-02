@@ -1,0 +1,85 @@
+P4_auc_ladder - figure record
+generated 2026-11-29T23:39:21
+script    scripts/figures/p4_auc_ladder.py
+files     P4_auc_ladder.png  P4_auc_ladder.pdf
+
+CLAIMS
+  S1  P/LP vs VUS separation is strong and reproduced by every method.
+  F3  Separation from benign variants is stronger; two ML arms reach
+      complete separation at n = 7 vs 10.
+  S6  The VUS-benign boundary is NOT claimed.
+
+SOURCE  out/esm/e02_merged.csv   (251 rows)
+
+P/LP VS VUS
+  Rosetta      AUC 0.844  [0.725, 0.947]  p < 0.002  n = 7 vs 191
+               panel removed: 0.853
+               backbone-special removed: 0.821
+  FoldX        AUC 0.881  [0.800, 0.957]  p < 0.002  n = 7 vs 191
+               panel removed: 0.860
+               backbone-special removed: 0.855
+  ThermoMPNN   AUC 0.934  [0.837, 0.996]  p < 0.002  n = 7 vs 191
+               panel removed: 0.893
+               backbone-special removed: 0.906
+  ESM-2        AUC 0.890  [0.809, 0.959]  p < 0.002  n = 7 vs 191
+               panel removed: 0.847
+               backbone-special removed: 0.870
+
+P/LP VS BENIGN
+  Rosetta      AUC 0.971  [0.871, 1.000]  p < 0.002  n = 7 vs 10
+               panel removed: 0.975
+               backbone-special removed: 0.944
+  FoldX        AUC 0.986  [0.914, 1.000]  p < 0.002  n = 7 vs 10
+               panel removed: 0.975
+               backbone-special removed: 0.972
+  ThermoMPNN   AUC 1.000  [1.000, 1.000]  p < 0.002  n = 7 vs 10   [complete separation]
+               panel removed: 1.000
+               backbone-special removed: 1.000
+  ESM-2        AUC 1.000  [1.000, 1.000]  p < 0.002  n = 7 vs 10   [complete separation]
+               panel removed: 1.000
+               backbone-special removed: 1.000
+
+VUS VS BENIGN
+  Rosetta      AUC 0.715  [0.557, 0.851]  p = 0.006  n = 191 vs 10
+               panel removed: 0.714
+               backbone-special removed: 0.664
+  FoldX        AUC 0.601  [0.479, 0.723]  p = 0.144  n = 191 vs 10
+               panel removed: 0.598
+               backbone-special removed: 0.526
+  ThermoMPNN   AUC 0.797  [0.663, 0.903]  p < 0.002  n = 191 vs 10
+               panel removed: 0.795
+               backbone-special removed: 0.765
+  ESM-2        AUC 0.707  [0.576, 0.832]  p = 0.008  n = 191 vs 10
+               panel removed: 0.703
+               backbone-special removed: 0.711
+
+ROSETTA PROTOCOL TRIO, P/LP vs VUS
+  as stored in the summary files:
+    v1  0.836
+    v2  0.838
+    v3  0.839
+  restricted to the 251 variants used everywhere else:
+    v1  0.840
+    v2  0.842
+    v3  0.844
+  v12 §7.4 quotes 0.840 / 0.842 / 0.844
+  The figure plots the restricted set. If the two rows above differ, the
+  summary files carry variants the rest of the analysis excludes.
+
+STATISTICS
+  bootstrap 2000 resamples, percentile CI 2.5/97.5
+  permutation 1000 shuffles, one-sided (AUC >= observed)
+  a degenerate CI (lo = hi = 1.000) is reported as complete separation,
+  never as 'AUC 1.0' (v12 §14.3 item 5)
+
+NOT CLAIMED
+  - 'AUC 1.0': complete separation of 7 vs 10 variants, not a precision
+    estimate; the bootstrap interval collapses
+  - the VUS-benign boundary: fails outright for FoldX and is not
+    significant anywhere once backbone-special variants are removed
+  - a weighted ensemble: 7 positives, any weighting overfits, and the
+    rank-mean consensus never beats ThermoMPNN
+
+KNOWN LIMITATION
+  P/LP is n = 7, three of them from the validation panel. See the
+  'panel removed' rows above.

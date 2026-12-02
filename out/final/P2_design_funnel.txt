@@ -1,0 +1,42 @@
+P2_design_funnel - figure record
+generated 2026-11-30T02:03:50
+script    scripts/figures/p2_design_funnel.py
+files     P2_design_funnel.png  P2_design_funnel.pdf
+
+PRINT SIZE AND POINT SIZES
+  canvas 24.0 x 16.5 cm
+  title 16.0  panel 12.5  stage 10.0  tool 11.0  family 9.5  foot 9.0 pt
+  these are point sizes on the poster.
+
+WHY THE PREVIOUS BUILD OVERLAPPED
+  suptitle and subtitle were placed in figure fractions; panel titles
+  came from ax.set_title(pad=10) in points. Nothing computed their
+  mutual clearance, so at 16.5 cm the subtitle landed on both panel
+  titles. The panel-B note ran off the right edge because it was drawn
+  inside ax2 with ha='left'.
+  Now: fixed cm bands, panel titles anchored to ax.get_position().x0,
+  and the note moved to the footer which spans the full width.
+
+FUNNEL (read from the files at run time)
+  candidates    284
+  clinical      277
+  not_modelled  7
+  dropped       24
+  scorable      253
+  final         251
+
+ARITHMETIC NOTE ON THE FIRST STEP
+  284 - 277 = 7 removed.
+  The enumerated reasons (positions 1, 8, 9, 10 and C188S) sum to five,
+  not seven. The breakdown is incomplete; the figure prints the count.
+
+METHOD MAP
+  Rosetta     9D58 chain A, deposited
+  ThermoMPNN  9D58 chain A, deposited
+  FoldX       9D58 chain A, RepairPDB-completed (+56 atoms)
+  ESM-2       UniProt P11532 sequence only
+
+FOLDX LABEL
+  'ampirik kuvvet alanı': weights fitted to >1000 experimental ddG
+  values (Guerois, Nielsen & Serrano, J Mol Biol 2002;320:369-387).
+  Excluded for numerical failure: G47W, S162R.

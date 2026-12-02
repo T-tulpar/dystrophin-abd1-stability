@@ -1,0 +1,39 @@
+M3_scoring_protocols - figure record
+generated 2026-11-30T02:00:22
+script    scripts/figures/m3_scoring_protocols.py
+files     M3_scoring_protocols.png  M3_scoring_protocols.pdf
+
+PRINT SIZE AND POINT SIZES
+  canvas 24.0 x 15.5 cm
+  title 17.0  head 13.5  family 10.5  label 11.5  cell 11.5  footer 9.5 pt
+  these are point sizes on the poster: the canvas is the print size.
+  Poster rule: body 24-32 pt, figure text 12-18 pt, never below 10 pt.
+
+WHY THE PREVIOUS VERSION WAS STILL SMALL
+  It was drawn at final size but the cells were 8.2 pt. 8 pt is a
+  journal size - readable at 25 cm, not at 1.5 m. Point size, not
+  scaling, was the remaining problem.
+
+TEXT BUDGET
+  24 cm column, 3.4 cm label column -> ~5 cm per method column.
+  At 11.5 pt a glyph averages ~5.9 pt, so ~24 characters per line.
+  Every cell is <=22 characters and <=2 lines.
+
+UNIT: REU
+  Rosetta Commons: arbitrary scale, 'sometimes referred to as REU'.
+  Alford 2017 (ref2015): parameterised on kcal/mol data, 'now expressed
+  in kcal/mol'. A 0.3 kcal/mol per REU factor is in neither source; our
+  anchor (Y231N +7.97 REU vs dTm -15 C) gives 0.6-0.9 per REU.
+
+TABLE
+                                Rosetta               FoldX          ThermoMPNN               ESM-2
+  Enerji fonksiyonuref2015_cart / moleküler mekanikampirik efektif / enerji (>1000 ΔΔG)grafik sinir ağı / (transfer öğrenme)maskeli dil modeli / (esm2_650M)
+  Girdi                          9D58 A9D58 A / (RepairPDB)      9D58 A grafiği         yalnız dizi
+  Örnekleme        5 FastRelax / replikatı  5 BuildModel / run     site-saturation 232 maskeli / geçiş
+  Birim                             REU            kcal/mol            kcal/mol                −LLR
+  Kapsam                     251 klinik          251 klinik         4.389 + 251         4.389 + 251
+
+NOT CLAIMED
+  - that any value is a calibrated free energy; all four are rankers
+  - that REU can be read as kcal/mol, nor that a 0.3 factor applies
+  - that a single absolute ddG threshold means anything

@@ -1,0 +1,50 @@
+P5_landscape_scatter - figure record
+generated 2026-11-30T02:53:30
+script    scripts/figures/p5_landscape_scatter.py
+files     P5_landscape_scatter.png  P5_landscape_scatter.pdf
+canvas    24.0 x 18.0 cm   axes 2.95-13.6 cm (10.6 cm tall)
+          title 16.0  panel 12.5  axis 11.0  legend 9.0  foot 8.5 pt
+markers   point 40  literature 140  legend 8
+
+PLOT AREA
+  axes 10.7 of 18.0 cm (was 9.1 of 17.0). Marker sizes were halved: with
+  251 overlapping points the marker size, not the axis size, decides
+  whether the cloud reads as structure or as a blob.
+  panel gap 0.10 -> 0.07 and left margin trimmed for extra width.
+
+CLAIM
+  Four method families rank the same variants similarly, and one of them
+  sees no structure.
+
+AXES  x = Rosetta ddg_ros (REU)   y = ThermoMPNN ddg_tm (kcal/mol)
+  Scales are not comparable and are never merged; the panels are read by
+  rank, not by slope.
+
+SPEARMAN rho, n = 251
+  Rosetta–FoldX           0.691
+  Rosetta–ThermoMPNN      0.737
+  Rosetta–ESM-2           0.653
+  FoldX–ThermoMPNN        0.700
+  FoldX–ESM-2             0.556
+  ThermoMPNN–ESM-2        0.691
+
+LEGEND ORDER (left to right by x)
+  o  K18N    x =    2.13   y =   0.89
+  P  D165V   x =    6.16   y =   1.51
+  v  Y231N   x =    7.99   y =   3.07
+  ^  L172H   x =   11.48   y =   2.54
+  s  A168D   x =   17.72   y =   2.24
+  D  L54R    x =   19.57   y =   2.92
+  X  A171P   x =   43.83   y =   3.61
+
+REMOVED ON PURPOSE
+  upper_bound rings - the flag is marked in the Gly/Pro panel.
+  five of the six rho values in the footer - one is printed, the range
+  carries the rest.
+
+NOT CLAIMED
+  - that a tight cloud means the two methods measure the same physical
+    quantity; they share the 9D58 backbone
+  - any slope or scaling relationship: the axes are in different units
+  - that AlphaMissense is right where ClinVar is silent; the right panel
+    shows its opinion, not a truth

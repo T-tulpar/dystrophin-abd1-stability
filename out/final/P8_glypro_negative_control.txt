@@ -1,0 +1,60 @@
+P8_glypro_negative_control - figure record
+generated 2026-11-30T00:29:05
+script    scripts/figures/p8_glypro_negative_control.py
+files     P8_glypro_negative_control.png  P8_glypro_negative_control.pdf
+
+CLAIM (S5)
+  Rosetta inflates Gly->X and X->P through backbone terms. A second
+  all-atom force field does not reproduce that inflation, so the penalty
+  belongs to the Rosetta cartesian protocol rather than to physics-based
+  scoring in general. The variants remain genuinely severe under all four
+  methods.
+
+SOURCES out/rosetta/ddg_clin277_v3.csv   (per-replicate, Rosetta v3)
+        out/foldx/glypro_percentiles.csv   (percentiles by subset)
+  EXCLUSIONS APPLIED: ['G47W', 'S162R']
+
+GROUP SIZES (disjoint rule)  {'Gly->X': 14, 'X->P': 20, 'other': 217}
+
+MEAN DELTA ENERGY TERM (REU)
+  term             Gly$\rightarrow$X     X$\rightarrow$P               other
+  fa_rep                        5.55               10.74                0.04
+  cart_bonded                   0.34                7.90               -0.75
+  omega                         1.25                4.02                0.13
+  fa_dun                        5.42                1.24                0.99
+  p_aa_pp                       2.23                1.22                0.39
+  fa_sol                       -1.30               -2.19               -0.69
+  fa_atr                        3.57                5.37                3.22
+
+THE OUTLIER TRAP, MEASURED
+  On the raw 253 rows, before the exclusion list:
+    fa_rep      Gly->X  raw    174.16   vs   5.55 after exclusion
+    fa_atr      Gly->X  raw     11.40   vs   3.57 after exclusion
+    fa_sol      Gly->X  raw     -3.11   vs  -1.30 after exclusion
+  One variant (G47W, ddG = +22,928) moves the fa_rep mean by a factor
+  of 31. This is why the exclusion is an explicit list, not a threshold.
+
+'OTHER' COLUMN vs v12 §7.4
+  All 14 backbone-special values reproduce exactly. The 'other' column
+  differs by up to 0.22 (fa_rep 0.04 here vs 0.26 in the note). Arithmetic
+  points to the note's 'other = 218' group still containing S162R:
+  (217 x 0.04 + x)/218 = 0.26 gives x ~ 48, and S162R's d_fa_rep is +46.8.
+  The note therefore applied half its exclusion list. Our numbers use both.
+  Nothing visible changes: 'other' is the control bar.
+
+FOUR-METHOD PERCENTILES BY SUBSET
+  backbone_special         n = 34   Rosetta 0.811   FoldX 0.696   ThermoMPNN 0.703   ESM-2 0.753
+  intersect_upper_bound    n = 25   Rosetta 0.927   FoldX 0.793   ThermoMPNN 0.834   ESM-2 0.796
+  upper_bound_all          n = 30   Rosetta 0.889   FoldX 0.749   ThermoMPNN 0.783   ESM-2 0.749
+  other                    n = 217  Rosetta 0.451   FoldX 0.469   ThermoMPNN 0.468   ESM-2 0.460
+
+NOT CLAIMED
+  - 'physics-based scoring inflates Gly/Pro most': falsified by these numbers
+  - that the Gly/Pro variants are 'upper bounds in disguise': a sequence-only
+    model also ranks them high, and the control sits near 0.47
+  - any single-variant backbone_share value (L54R swings 30.9 -> 13.8 -> 28.4 %)
+
+KNOWN LIMITATION
+  The mechanism behind the Rosetta inflation is measured, not explained.
+  FoldX's scale is compressed (A171P 11.54 vs Rosetta 44.29); percentiles are
+  compression-invariant, so the comparison holds, but this is unchecked.
